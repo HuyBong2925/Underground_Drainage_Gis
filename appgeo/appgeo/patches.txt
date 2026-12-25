@@ -1,0 +1,39 @@
+[pre_model_sync]
+# Patches added in this section will be executed before doctypes are migrated
+# Read docs to understand patches: https://frappeframework.com/docs/v14/user/en/database-migrations
+appgeo.patches.rename_drainage_to_underground
+
+[post_model_sync]
+# Patches added in this section will be executed after doctypes are migrated
+appgeo.patches.add_postgis_geometry_column
+# seed_infrastructure_types PHẢI chạy trước mọi patch insert Underground GIS
+# Layer/Incident/Inspection/Work Order qua ORM (doc.insert()) — field
+# infrastructure_type trên các doctype này là Link -> Infrastructure Type,
+# insert sẽ lỗi nếu record Infrastructure Type target chưa tồn tại.
+appgeo.patches.seed_infrastructure_types
+# Bổ sung ELECTRIC_CABLE/TELECOM_CABLE cho site đã migrate seed_infrastructure_types
+# trước đó (patch cũ không tự re-run dù nội dung file được sửa để thêm 2 loại này).
+appgeo.patches.seed_infrastructure_types_cable
+appgeo.patches.verify_infrastructure_type_links
+# Gộp Drain Replaced Component + Water Supply Replaced Component thành 1 doctype
+# chung Underground Replaced Component — PHẢI chạy sau khi doctype JSON mới đã
+# được sync (post_model_sync) và sau seed_infrastructure_types (dùng Infrastructure
+# Type làm Link target). Patch tự xoá 2 doctype cũ sau khi migrate xong dữ liệu.
+appgeo.patches.consolidate_replaced_components
+appgeo.patches.seed_gis_layers
+appgeo.patches.seed_gis_layers_cable
+appgeo.patches.migrate_drainage_geometry_from_gismap
+appgeo.patches.seed_treatment_plant_layers
+appgeo.patches.seed_water_supply_technical_fields
+appgeo.patches.add_postgis_geometry_column_underground_asset
+appgeo.patches.migrate_assets_to_underground_asset
+appgeo.patches.migrate_child_assets
+appgeo.patches.add_properties_column_underground_asset
+# Phải chạy SAU khi model sync đã tạo cột source_incident/source_inspection trên
+# Work Order (field mới) và TRƯỚC drop_underground_plan_doctypes (xoá dữ liệu Plan
+# nguồn) — schema sync không tự xoá cột "plan" cũ nên dữ liệu vẫn còn để backfill.
+appgeo.patches.backfill_wo_source_from_plan
+appgeo.patches.drop_underground_plan_doctypes
+# Dataplatform: JSON → JSONB cho extra_data / schema / row_data + GIN trên cột dữ liệu.
+# Phải chạy SAU model sync (bảng/cột đã tồn tại). Idempotent; không đổi giá trị ngữ nghĩa.
+appgeo.patches.migrate_dataplatform_dynamic_json_to_jsonb

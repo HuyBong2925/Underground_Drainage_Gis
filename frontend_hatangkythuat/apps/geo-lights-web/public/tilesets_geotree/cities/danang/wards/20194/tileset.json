@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8817570145002094,
+        0.2798364755005936,
+        1.888637400391634,
+        0.2831917907547663,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20194",
+      "ten_xa": "Hải Vân",
+      "sap_nhap": "Hòa Hiệp Bắc, Hòa Hiệp Nam, Hòa Bắc, Hòa Liên (1 phần)",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 9,
+      "dtich_km2": 406.09,
+      "dan_so": 48992,
+      "matdo_km2": 120.64,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

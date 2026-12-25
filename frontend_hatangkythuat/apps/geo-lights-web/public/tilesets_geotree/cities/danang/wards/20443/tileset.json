@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.871176915841082,
+        0.2744536531946398,
+        1.8745241431871427,
+        0.2774722524958417,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20443",
+      "ten_xa": "Hùng Sơn",
+      "sap_nhap": "Ch’ơm,  Gari, Tr’hy, Axan",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 86,
+      "dtich_km2": 287.95,
+      "dan_so": 7958,
+      "matdo_km2": 27.64,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

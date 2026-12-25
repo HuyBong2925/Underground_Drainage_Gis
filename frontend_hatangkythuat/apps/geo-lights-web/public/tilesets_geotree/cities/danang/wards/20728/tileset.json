@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.881690674535341,
+        0.2681994927129208,
+        1.8853576112937813,
+        0.27175792235176477,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20728",
+      "ten_xa": "Phước Hiệp",
+      "sap_nhap": "Phước Hòa, Phước Hiệp",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 94,
+      "dtich_km2": 340.05,
+      "dan_so": 4529,
+      "matdo_km2": 13.32,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

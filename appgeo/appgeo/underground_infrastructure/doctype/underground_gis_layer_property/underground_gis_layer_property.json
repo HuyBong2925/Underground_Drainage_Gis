@@ -1,0 +1,71 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-06-24 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "name_properties",
+    "code_properties",
+    "type_properties",
+    "default_value",
+    "order_properties",
+    "is_show"
+  ],
+  "fields": [
+    {
+      "fieldname": "name_properties",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Tên thuộc tính",
+      "reqd": 1
+    },
+    {
+      "fieldname": "code_properties",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Mã thuộc tính",
+      "reqd": 1
+    },
+    {
+      "fieldname": "type_properties",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Kiểu dữ liệu",
+      "options": "string\ntext\nfloat\nint\nbool\ndate"
+    },
+    {
+      "fieldname": "default_value",
+      "fieldtype": "Data",
+      "label": "Giá trị mặc định"
+    },
+    {
+      "fieldname": "order_properties",
+      "fieldtype": "Int",
+      "in_list_view": 1,
+      "label": "Thứ tự hiển thị"
+    },
+    {
+      "default": "1",
+      "fieldname": "is_show",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "label": "Hiển thị"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "istable": 1,
+  "links": [],
+  "modified": "2026-06-24 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Underground GIS Layer Property",
+  "owner": "Administrator",
+  "permissions": [],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": []
+}

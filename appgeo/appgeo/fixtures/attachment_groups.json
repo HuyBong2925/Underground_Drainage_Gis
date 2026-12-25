@@ -1,0 +1,50 @@
+[
+  {
+    "doctype": "Attachment Group",
+    "modified": "2026-04-20 00:00:00.000000",
+    "modified_by": "Administrator",
+    "creation": "2026-04-20 00:00:00.000000",
+    "owner": "Administrator",
+    "name": "image",
+    "attachment_group_code": "image",
+    "attachment_group_name": "Hình ảnh",
+    "description": "Ảnh jpg, png, webp, svg",
+    "is_active": 1
+  },
+  {
+    "doctype": "Attachment Group",
+    "modified": "2026-04-20 00:00:00.000000",
+    "modified_by": "Administrator",
+    "creation": "2026-04-20 00:00:00.000000",
+    "owner": "Administrator",
+    "name": "document",
+    "attachment_group_code": "document",
+    "attachment_group_name": "Tài liệu",
+    "description": "Tài liệu pdf, docx, doc, xlsx",
+    "is_active": 1
+  },
+  {
+    "doctype": "Attachment Group",
+    "modified": "2026-04-20 00:00:00.000000",
+    "modified_by": "Administrator",
+    "creation": "2026-04-20 00:00:00.000000",
+    "owner": "Administrator",
+    "name": "model_3d",
+    "attachment_group_code": "model_3d",
+    "attachment_group_name": "Model 3D",
+    "description": "Model 3D glb, gltf",
+    "is_active": 1
+  },
+  {
+    "doctype": "Attachment Group",
+    "modified": "2026-04-20 00:00:00.000000",
+    "modified_by": "Administrator",
+    "creation": "2026-04-20 00:00:00.000000",
+    "owner": "Administrator",
+    "name": "icon",
+    "attachment_group_code": "icon",
+    "attachment_group_name": "Icon",
+    "description": "Icon svg, png nhỏ",
+    "is_active": 1
+  }
+]

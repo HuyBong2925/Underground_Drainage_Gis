@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.873777683319357,
+        0.2700834011075232,
+        1.8769346697769493,
+        0.27283620421693927,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20704",
+      "ten_xa": "La Dêê",
+      "sap_nhap": "Đắc Tôi, La Dêê",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 78,
+      "dtich_km2": 184.81,
+      "dan_so": 2930,
+      "matdo_km2": 15.85,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

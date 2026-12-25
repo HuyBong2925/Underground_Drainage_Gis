@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8718550286153597,
+        0.27170606861968793,
+        1.8753179363842423,
+        0.27491565930093553,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20698",
+      "ten_xa": "La Êê",
+      "sap_nhap": "Chơ Chun, La Êê",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 79,
+      "dtich_km2": 243.12,
+      "dan_so": 2371,
+      "matdo_km2": 9.75,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

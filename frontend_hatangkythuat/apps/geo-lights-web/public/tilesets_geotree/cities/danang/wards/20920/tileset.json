@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8839950676533346,
+        0.26651788543191723,
+        1.8880993839223246,
+        0.2693793352872695,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20920",
+      "ten_xa": "Trà Đốc",
+      "sap_nhap": "Trà Bui, Trà Đốc",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 37,
+      "dtich_km2": 233.61,
+      "dan_so": 10475,
+      "matdo_km2": 44.84,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

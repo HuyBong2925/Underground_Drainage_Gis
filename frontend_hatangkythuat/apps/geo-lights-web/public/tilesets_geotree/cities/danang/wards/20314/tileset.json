@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8881257034874446,
+        0.27825370621512996,
+        1.88912836023613,
+        0.2797525077102799,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20314",
+      "ten_xa": "Hòa Xuân",
+      "sap_nhap": "Hòa Xuân, Hòa Châu, Hòa Phước ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 12,
+      "dtich_km2": 27.96,
+      "dan_so": 85580,
+      "matdo_km2": 3060.8,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "inspection_code",
+    "asset_list",
+    "inspection_date",
+    "inspection_type",
+    "inspection_unit",
+    "inspector_name",
+    "infrastructure_type",
+    "inspection_details",
+    "subzone",
+    "catchment_zone",
+    "flow_velocity_ms",
+    "measured_flow_m3s",
+    "water_level_m",
+    "rainfall_prior_24h_mm",
+    "sediment_depth_cm",
+    "sediment_fill_percent",
+    "blockage_percent",
+    "blockage_type",
+    "pipe_condition",
+    "joint_condition",
+    "cover_condition",
+    "inlet_condition",
+    "erosion_condition",
+    "condition_level",
+    "recommended_action",
+    "urgency_level",
+    "description",
+    "status",
+    "generate_incident",
+    "generate_plan_recommendation",
+    "next_inspection_date",
+    "inspection_images"
+  ],
+  "fields": [
+    {
+      "fieldname": "inspection_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Inspection Code",
+      "read_only": 1,
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "asset_list",
+      "fieldtype": "Table",
+      "label": "Asset List",
+      "options": "Underground Inspection Asset"
+    },
+    {
+      "fieldname": "inspection_date",
+      "fieldtype": "Datetime",
+      "label": "Inspection Date"
+    },
+    {
+      "fieldname": "inspection_type",
+      "fieldtype": "Link",
+      "label": "Inspection Type",
+      "options": "Drain Inspection Type"
+    },
+    {
+      "fieldname": "inspection_unit",
+      "fieldtype": "Link",
+      "label": "Inspection Unit",
+      "options": "Unit"
+    },
+    {
+      "fieldname": "inspector_name",
+      "fieldtype": "Link",
+      "label": "Inspector Name",
+      "options": "User"
+    },
+    {
+      "fieldname": "infrastructure_type",
+      "fieldtype": "Link",
+      "label": "Infrastructure Type",
+      "options": "Infrastructure Type",
+      "default": "DRAINAGE",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "inspection_details",
+      "fieldtype": "JSON",
+      "label": "Inspection Details"
+    },
+    {
+      "fieldname": "subzone",
+      "fieldtype": "Link",
+      "label": "Subzone",
+      "options": "Drainage Subzone"
+    },
+    {
+      "fieldname": "catchment_zone",
+      "fieldtype": "Link",
+      "label": "Catchment Zone",
+      "options": "Catchment Zone"
+    },
+    {
+      "fieldname": "flow_velocity_ms",
+      "fieldtype": "Float",
+      "label": "Flow Velocity (m/s)"
+    },
+    {
+      "fieldname": "measured_flow_m3s",
+      "fieldtype": "Float",
+      "label": "Measured Flow (m³/s)"
+    },
+    {
+      "fieldname": "water_level_m",
+      "fieldtype": "Float",
+      "label": "Water Level (m)"
+    },
+    {
+      "fieldname": "rainfall_prior_24h_mm",
+      "fieldtype": "Float",
+      "label": "Rainfall Prior 24h (mm)"
+    },
+    {
+      "fieldname": "sediment_depth_cm",
+      "fieldtype": "Float",
+      "label": "Sediment Depth (cm)"
+    },
+    {
+      "fieldname": "sediment_fill_percent",
+      "fieldtype": "Float",
+      "label": "Sediment Fill (%)"
+    },
+    {
+      "fieldname": "blockage_percent",
+      "fieldtype": "Float",
+      "label": "Blockage (%)"
+    },
+    {
+      "fieldname": "blockage_type",
+      "fieldtype": "Select",
+      "label": "Blockage Type",
+      "options": "\nBùn cặn\nRác thải\nThực vật\nVật cứng\nHỗn hợp\nKhông tắc"
+    },
+    {
+      "fieldname": "pipe_condition",
+      "fieldtype": "Link",
+      "label": "Pipe Condition",
+      "options": "Structural Condition"
+    },
+    {
+      "fieldname": "joint_condition",
+      "fieldtype": "Link",
+      "label": "Joint Condition",
+      "options": "Structural Condition"
+    },
+    {
+      "fieldname": "cover_condition",
+      "fieldtype": "Link",
+      "label": "Cover Condition",
+      "options": "Structural Condition"
+    },
+    {
+      "fieldname": "inlet_condition",
+      "fieldtype": "Link",
+      "label": "Inlet Condition",
+      "options": "Structural Condition"
+    },
+    {
+      "fieldname": "erosion_condition",
+      "fieldtype": "Link",
+      "label": "Erosion Condition",
+      "options": "Structural Condition"
+    },
+    {
+      "fieldname": "condition_level",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Condition Level",
+      "options": "Drain Condition Level",
+      "reqd": 1
+    },
+    {
+      "fieldname": "recommended_action",
+      "fieldtype": "Link",
+      "label": "Recommended Action",
+      "options": "Drain Maintenance Action"
+    },
+    {
+      "fieldname": "urgency_level",
+      "fieldtype": "Select",
+      "label": "Urgency Level",
+      "options": "\nKhông cấp bách\nTrong 3 tháng\nTrong 1 tháng\nKhẩn cấp"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Status",
+      "options": "New\nPlanned\nAssigned\nResolved\nClosed",
+      "default": "New"
+    },
+    {
+      "fieldname": "generate_incident",
+      "fieldtype": "Check",
+      "label": "Generate Incident"
+    },
+    {
+      "fieldname": "generate_plan_recommendation",
+      "fieldtype": "Check",
+      "label": "Generate Plan Recommendation"
+    },
+    {
+      "fieldname": "next_inspection_date",
+      "fieldtype": "Date",
+      "label": "Next Inspection Date"
+    },
+    {
+      "fieldname": "inspection_images",
+      "fieldtype": "Table",
+      "label": "Inspection Images",
+      "options": "Underground Inspection Image"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Underground Inspection",
+  "owner": "Administrator",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "inspection_code"
+}

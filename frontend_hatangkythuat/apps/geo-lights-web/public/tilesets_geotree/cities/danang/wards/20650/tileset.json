@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8895113029273103,
+        0.2749357829472108,
+        1.8911106004807903,
+        0.27627539296128645,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20650",
+      "ten_xa": "Xuân Phú",
+      "sap_nhap": "Hương An, Quế Xuân 1, Quế Xuân 2, Quế Phú",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 52,
+      "dtich_km2": 51.99,
+      "dan_so": 37083,
+      "matdo_km2": 713.27,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

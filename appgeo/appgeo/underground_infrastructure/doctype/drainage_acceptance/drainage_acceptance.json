@@ -1,0 +1,137 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "acceptance_code",
+    "work_order",
+    "acceptance_date",
+    "accepted_by",
+    "acceptance_unit",
+    "blockage_percent_after",
+    "sediment_depth_after_cm",
+    "flow_test_passed",
+    "acceptance_result",
+    "acceptance_note",
+    "rework_required",
+    "rework_note",
+    "close_work_order",
+    "acceptance_images"
+  ],
+  "fields": [
+    {
+      "fieldname": "acceptance_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Acceptance Code",
+      "read_only": 1,
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "work_order",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Work Order",
+      "options": "Underground Work Order",
+      "reqd": 1
+    },
+    {
+      "fieldname": "acceptance_date",
+      "fieldtype": "Datetime",
+      "label": "Acceptance Date"
+    },
+    {
+      "fieldname": "accepted_by",
+      "fieldtype": "Data",
+      "label": "Accepted By"
+    },
+    {
+      "fieldname": "acceptance_unit",
+      "fieldtype": "Link",
+      "label": "Acceptance Unit",
+      "options": "Unit"
+    },
+    {
+      "fieldname": "blockage_percent_after",
+      "fieldtype": "Float",
+      "label": "Blockage % After"
+    },
+    {
+      "fieldname": "sediment_depth_after_cm",
+      "fieldtype": "Float",
+      "label": "Sediment Depth After (cm)"
+    },
+    {
+      "fieldname": "flow_test_passed",
+      "fieldtype": "Check",
+      "label": "Flow Test Passed"
+    },
+    {
+      "fieldname": "acceptance_result",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Acceptance Result",
+      "options": "Drain Acceptance Result"
+    },
+    {
+      "fieldname": "acceptance_note",
+      "fieldtype": "Small Text",
+      "label": "Acceptance Note"
+    },
+    {
+      "fieldname": "rework_required",
+      "fieldtype": "Check",
+      "label": "Rework Required"
+    },
+    {
+      "fieldname": "rework_note",
+      "fieldtype": "Small Text",
+      "label": "Rework Note"
+    },
+    {
+      "fieldname": "close_work_order",
+      "fieldtype": "Check",
+      "label": "Close Work Order"
+    },
+    {
+      "fieldname": "acceptance_images",
+      "fieldtype": "Table",
+      "label": "Acceptance Images",
+      "options": "Drainage Acceptance Image"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Drainage Acceptance",
+  "owner": "Administrator",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "acceptance_code"
+}

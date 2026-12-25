@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8900273967871246,
+        0.2696013586214156,
+        1.8918111232826627,
+        0.2714698732120156,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20854",
+      "ten_xa": "Tiên Phước",
+      "sap_nhap": "Tiên Kỳ, Tiên Mỹ, Tiên Phong, Tiên Thọ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 31,
+      "dtich_km2": 74.63,
+      "dan_so": 28137,
+      "matdo_km2": 377.02,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

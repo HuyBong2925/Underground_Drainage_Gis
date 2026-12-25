@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8947372201335093,
+        0.26814933195021917,
+        1.897858584421068,
+        0.2702862956330682,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20965",
+      "ten_xa": "Núi Thành",
+      "sap_nhap": "Núi Thành, Tam Quang, Tam Nghĩa, Tam Hiệp, Tam Giang ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 17,
+      "dtich_km2": 124.75,
+      "dan_so": 69406,
+      "matdo_km2": 556.36,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-03 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sector",
+  "title",
+  "chart_type",
+  "source",
+  "facility_type",
+  "sub_table_key",
+  "group_by",
+  "metric",
+  "metric_field",
+  "filters",
+  "color",
+  "order_idx",
+  "extra_config"
+ ],
+ "fields": [
+  {"fieldname": "sector", "fieldtype": "Data", "label": "Sector Key", "reqd": 1, "in_list_view": 1, "search_index": 1},
+  {"fieldname": "title", "fieldtype": "Data", "label": "Tên biểu đồ", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "chart_type", "fieldtype": "Select", "label": "Loại biểu đồ", "options": "bar\nhorizontal_bar\npie\ndonut\nline\narea", "default": "bar", "reqd": 1},
+  {"fieldname": "source", "fieldtype": "Select", "label": "Nguồn dữ liệu", "options": "facility\nsub_table", "default": "facility"},
+  {"fieldname": "facility_type", "fieldtype": "Data", "label": "Loại cơ sở"},
+  {"fieldname": "sub_table_key", "fieldtype": "Data", "label": "Bảng con (key)"},
+  {"fieldname": "group_by", "fieldtype": "Data", "label": "Nhóm theo"},
+  {"fieldname": "metric", "fieldtype": "Select", "label": "Phép đo", "options": "count\nsum\navg", "default": "count", "reqd": 1},
+  {"fieldname": "metric_field", "fieldtype": "Data", "label": "Trường số"},
+  {"fieldname": "filters", "fieldtype": "JSON", "label": "Bộ lọc"},
+  {"fieldname": "color", "fieldtype": "Data", "label": "Màu", "default": "#2196F3"},
+  {"fieldname": "order_idx", "fieldtype": "Int", "label": "Thứ tự", "default": 0},
+  {"fieldname": "extra_config", "fieldtype": "JSON", "label": "Cấu hình mở rộng"}
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-03 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Dataplatform  Manager",
+ "name": "DP Dashboard Chart",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

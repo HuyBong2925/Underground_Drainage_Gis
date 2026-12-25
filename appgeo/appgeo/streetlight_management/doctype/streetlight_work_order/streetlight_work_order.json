@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:work_order_code",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_order_code",
+  "plan",
+  "plan_name",
+  "work_type",
+  "area",
+  "assigned_unit",
+  "assigned_person",
+  "issued_by",
+  "issue_date",
+  "expected_start_date",
+  "expected_end_date",
+  "completion_date",
+  "priority_level",
+  "status",
+  "description",
+  "work_order_lights"
+ ],
+ "fields": [
+  {
+   "fieldname": "work_order_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã phiếu công việc",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "plan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Kế hoạch",
+   "options": "Streetlight Plan"
+  },
+  {
+   "fetch_from": "plan.plan_name",
+   "fieldname": "plan_name",
+   "fieldtype": "Data",
+   "label": "Tên kế hoạch",
+   "read_only": 1
+  },
+  {
+   "fieldname": "work_type",
+   "fieldtype": "Select",
+   "label": "Loại công việc",
+   "options": "Repair\nReplace\nInspect\nClean\nUpgrade\nInstall\nDecommission"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Khu vực",
+   "options": "Area"
+  },
+  {
+   "fieldname": "assigned_unit",
+   "fieldtype": "Link",
+   "label": "Đơn vị thực hiện",
+   "options": "Unit"
+  },
+  {
+   "fieldname": "assigned_person",
+   "fieldtype": "Data",
+   "label": "Người thực hiện"
+  },
+  {
+   "fieldname": "issued_by",
+   "fieldtype": "Data",
+   "label": "Người giao việc"
+  },
+  {
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "label": "Ngày giao"
+  },
+  {
+   "fieldname": "expected_start_date",
+   "fieldtype": "Date",
+   "label": "Ngày bắt đầu dự kiến"
+  },
+  {
+   "fieldname": "expected_end_date",
+   "fieldtype": "Date",
+   "label": "Ngày kết thúc dự kiến"
+  },
+  {
+   "fieldname": "completion_date",
+   "fieldtype": "Date",
+   "label": "Ngày hoàn thành"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority_level",
+   "fieldtype": "Select",
+   "label": "Mức ưu tiên",
+   "options": "Low\nMedium\nHigh\nVery High"
+  },
+  {
+   "default": "Chưa xử lý",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trạng thái",
+   "options": "Chưa xử lý\nĐang thực hiện\nChờ nghiệm thu\nĐã nghiệm thu đạt\nNghiệm thu không đạt"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Mô tả"
+  },
+  {
+   "fieldname": "work_order_lights",
+   "fieldtype": "Table",
+   "label": "Đèn trong phiếu",
+   "options": "Streetlight Work Order Light"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Work Order",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "work_order_code",
+ "track_changes": 1
+}

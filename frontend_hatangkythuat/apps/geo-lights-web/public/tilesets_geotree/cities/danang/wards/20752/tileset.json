@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8814008626130478,
+        0.2651816089967124,
+        1.884337658332209,
+        0.26937748523826205,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20752",
+      "ten_xa": "Phước Thành",
+      "sap_nhap": "Phước Lộc, Phước Kim, Phước Thành",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 93,
+      "dtich_km2": 286.65,
+      "dan_so": 4651,
+      "matdo_km2": 16.23,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

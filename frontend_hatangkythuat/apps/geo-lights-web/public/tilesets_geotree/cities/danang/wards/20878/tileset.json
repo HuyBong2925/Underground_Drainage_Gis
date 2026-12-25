@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8894828715137948,
+        0.2684641544406937,
+        1.8916266419807273,
+        0.2704766586945828,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20878",
+      "ten_xa": "Thạnh Bình",
+      "sap_nhap": "Tiên Lập, Tiên Lộc, Tiên An, Tiên Cảnh",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 32,
+      "dtich_km2": 100.89,
+      "dan_so": 24775,
+      "matdo_km2": 245.56,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

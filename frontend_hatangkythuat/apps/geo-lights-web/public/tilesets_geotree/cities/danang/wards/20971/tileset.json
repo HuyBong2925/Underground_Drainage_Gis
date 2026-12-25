@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8933842408973633,
+        0.270196987135243,
+        1.8955002780824812,
+        0.27205597222812733,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20971",
+      "ten_xa": "Tam Xuân",
+      "sap_nhap": "Tam Xuân I, Tam Xuân II, Tam Tiến ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 21,
+      "dtich_km2": 66.92,
+      "dan_so": 42834,
+      "matdo_km2": 640.08,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

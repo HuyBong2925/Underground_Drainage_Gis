@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:acceptance_code",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "acceptance_code",
+  "work_order",
+  "acceptance_date",
+  "accepted_by",
+  "acceptance_unit",
+  "acceptance_result",
+  "acceptance_note",
+  "rework_required",
+  "rework_note"
+ ],
+ "fields": [
+  {
+   "fieldname": "acceptance_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã nghiệm thu",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Phiếu công việc",
+   "options": "Streetlight Work Order",
+   "reqd": 1
+  },
+  {
+   "fieldname": "acceptance_date",
+   "fieldtype": "Date",
+   "label": "Ngày nghiệm thu"
+  },
+  {
+   "fieldname": "accepted_by",
+   "fieldtype": "Data",
+   "label": "Người nghiệm thu"
+  },
+  {
+   "fieldname": "acceptance_unit",
+   "fieldtype": "Link",
+   "label": "Đơn vị nghiệm thu",
+   "options": "Unit"
+  },
+  {
+   "fieldname": "acceptance_result",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Kết quả",
+   "options": "Đạt\nĐạt có điều kiện\nKhông đạt"
+  },
+  {
+   "fieldname": "acceptance_note",
+   "fieldtype": "Small Text",
+   "label": "Ghi chú nghiệm thu"
+  },
+  {
+   "fieldname": "rework_required",
+   "fieldtype": "Check",
+   "label": "Cần làm lại"
+  },
+  {
+   "fieldname": "rework_note",
+   "fieldtype": "Small Text",
+   "label": "Ghi chú làm lại"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Acceptance",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

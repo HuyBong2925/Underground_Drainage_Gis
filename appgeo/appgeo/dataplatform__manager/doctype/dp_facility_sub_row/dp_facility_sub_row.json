@@ -1,0 +1,51 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "facility",
+    "sub_table_key",
+    "row_data"
+  ],
+  "fields": [
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Cơ sở",
+      "options": "DP Facility",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "sub_table_key",
+      "fieldtype": "Data",
+      "label": "Tên bảng con",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "row_data",
+      "fieldtype": "JSON",
+      "label": "Dữ liệu hàng (JSON)"
+    }
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Facility Sub Row",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1, "delete": 1, "email": 1, "export": 1, "print": 1,
+      "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}

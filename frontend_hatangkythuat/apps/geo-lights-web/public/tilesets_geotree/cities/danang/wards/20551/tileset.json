@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.889072754046162,
+        0.2768118373601792,
+        1.890421998277708,
+        0.2775930816399568,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20551",
+      "ten_xa": "Điện Bàn",
+      "sap_nhap": "Điện Phương, Điện Minh, Vĩnh Điện",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 59,
+      "dtich_km2": 19.78,
+      "dan_so": 41270,
+      "matdo_km2": 2086.45,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

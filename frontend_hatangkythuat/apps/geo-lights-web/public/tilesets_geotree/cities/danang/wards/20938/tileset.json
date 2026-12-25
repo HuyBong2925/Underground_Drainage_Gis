@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8836790059790902,
+        0.2642875117275011,
+        1.886921967355636,
+        0.2672853765171891,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20938",
+      "ten_xa": "Trà Leng",
+      "sap_nhap": "Trà Dơn, Trà Leng",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 43,
+      "dtich_km2": 221.15,
+      "dan_so": 6586,
+      "matdo_km2": 29.78,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

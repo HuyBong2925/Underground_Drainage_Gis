@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8878863490338256,
+        0.2732080117074914,
+        1.890826687771368,
+        0.27529292967204655,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20662",
+      "ten_xa": "Quế Sơn Trung",
+      "sap_nhap": "Quế Mỹ, Quế Hiệp, Quế Thuận, Quế Châu",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 50,
+      "dtich_km2": 111.37,
+      "dan_so": 33300,
+      "matdo_km2": 299,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:type_code",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "type_code",
+  "type_name",
+  "lighting_category",
+  "lamp_type",
+  "wattage",
+  "pole_height",
+  "luminous_flux",
+  "color_temperature",
+  "average_lifespan",
+  "description",
+  "maintenance_notes",
+  "risk_notes",
+  "default_model_3d_url",
+  "default_3d_properties",
+  "default_2d",
+  "is_active"
+ ],
+ "fields": [
+  {
+   "fieldname": "type_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã loại đèn",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tên loại đèn",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lighting_category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Danh mục chiếu sáng"
+  },
+  {
+   "fieldname": "lamp_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Loại bóng đèn",
+   "options": "LED\nHPS\nMH\nCFL\nOther"
+  },
+  {
+   "fieldname": "wattage",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Công suất (W)"
+  },
+  {
+   "fieldname": "pole_height",
+   "fieldtype": "Float",
+   "label": "Chiều cao cột (m)"
+  },
+  {
+   "fieldname": "luminous_flux",
+   "fieldtype": "Float",
+   "label": "Quang thông (lm)"
+  },
+  {
+   "fieldname": "color_temperature",
+   "fieldtype": "Int",
+   "label": "Nhiệt độ màu (K)"
+  },
+  {
+   "fieldname": "average_lifespan",
+   "fieldtype": "Float",
+   "label": "Tuổi thọ TB (giờ)"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Mô tả"
+  },
+  {
+   "fieldname": "maintenance_notes",
+   "fieldtype": "Small Text",
+   "label": "Ghi chú vận hành/bảo trì"
+  },
+  {
+   "fieldname": "risk_notes",
+   "fieldtype": "Small Text",
+   "label": "Ghi chú rủi ro"
+  },
+  {
+   "fieldname": "default_model_3d_url",
+   "fieldtype": "Data",
+   "label": "Default Model 3D URL"
+  },
+  {
+   "default": "{\"scale\": 1.0, \"bearing\": 0.0, \"elevation\": 0.0}",
+   "fieldname": "default_3d_properties",
+   "fieldtype": "JSON",
+   "label": "Default 3D Properties"
+  },
+  {
+   "fieldname": "default_2d",
+   "fieldtype": "Data",
+   "label": "Default 2D"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Đang sử dụng"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "type_name",
+ "track_changes": 1
+}

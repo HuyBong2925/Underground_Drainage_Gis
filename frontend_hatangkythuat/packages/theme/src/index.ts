@@ -1,0 +1,10 @@
+// Main re-exports for @geo/theme package
+export { default as Providers } from './components/Providers'
+export { default as AuthGuard } from './components/AuthGuard'
+export { default as Logo } from './components/layout/shared/Logo'
+export { default as UserDropdown } from './components/layout/shared/UserDropdown'
+export { default as ModeDropdown } from './components/layout/shared/ModeDropdown'
+export { default as Navigation } from './components/layout/vertical/Navigation'
+export { default as Navbar } from './components/layout/vertical/Navbar'
+export { default as Footer } from './components/layout/vertical/Footer'
+export * from './lib/keycloak'

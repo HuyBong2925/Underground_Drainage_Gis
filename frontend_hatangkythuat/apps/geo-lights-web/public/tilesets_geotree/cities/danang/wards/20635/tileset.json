@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8900191239264703,
+        0.2759346872380047,
+        1.8921554767440818,
+        0.27701392903426836,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20635",
+      "ten_xa": "Duy Nghĩa",
+      "sap_nhap": "Duy Thành, Duy Hải, Duy Nghĩa",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 55,
+      "dtich_km2": 35.36,
+      "dan_so": 32143,
+      "matdo_km2": 909.02,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

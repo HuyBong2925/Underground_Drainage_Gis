@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8872149034172914,
+        0.2766324175130748,
+        1.8889343145298931,
+        0.27800323401417565,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20569",
+      "ten_xa": "Điện Bàn Tây",
+      "sap_nhap": "Điện Hồng, Điện Thọ, Điện Phước",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 63,
+      "dtich_km2": 43.31,
+      "dan_so": 44473,
+      "matdo_km2": 1026.85,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

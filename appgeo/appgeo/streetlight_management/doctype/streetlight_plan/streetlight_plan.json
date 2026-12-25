@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "plan_code",
+  "plan_name",
+  "plan_type",
+  "area",
+  "management_unit",
+  "start_date",
+  "end_date",
+  "total_budget",
+  "created_by_person",
+  "approved_by_person",
+  "status",
+  "description",
+  "plan_lights",
+  "related_incidents",
+  "related_inspections"
+ ],
+ "fields": [
+  {
+   "fieldname": "plan_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã kế hoạch",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tên kế hoạch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plan_type",
+   "fieldtype": "Data",
+   "label": "Loại kế hoạch"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Khu vực",
+   "options": "Area"
+  },
+  {
+   "fieldname": "management_unit",
+   "fieldtype": "Link",
+   "label": "Đơn vị quản lý",
+   "options": "Unit"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Ngày bắt đầu"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "Ngày kết thúc"
+  },
+  {
+   "fieldname": "total_budget",
+   "fieldtype": "Currency",
+   "label": "Tổng ngân sách"
+  },
+  {
+   "fieldname": "created_by_person",
+   "fieldtype": "Data",
+   "label": "Người lập"
+  },
+  {
+   "fieldname": "approved_by_person",
+   "fieldtype": "Data",
+   "label": "Người phê duyệt"
+  },
+  {
+   "default": "Chờ duyệt",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trạng thái",
+   "options": "Nháp\nChờ duyệt\nĐã duyệt\nĐang xử lý\nHoàn thành\nHủy"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Mô tả"
+  },
+  {
+   "fieldname": "plan_lights",
+   "fieldtype": "Table",
+   "label": "Đèn trong kế hoạch",
+   "options": "Streetlight Plan Light"
+  },
+  {
+   "fieldname": "related_incidents",
+   "fieldtype": "Table",
+   "label": "Sự cố liên quan",
+   "options": "Streetlight Plan Incident"
+  },
+  {
+   "fieldname": "related_inspections",
+   "fieldtype": "Table",
+   "label": "Phiếu kiểm tra liên quan",
+   "options": "Streetlight Plan Inspection"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Plan",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "plan_name",
+ "track_changes": 1
+}

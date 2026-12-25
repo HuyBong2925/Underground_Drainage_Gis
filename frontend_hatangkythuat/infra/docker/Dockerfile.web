@@ -1,0 +1,47 @@
+# Multi-stage build for Next.js web apps
+FROM node:20-alpine AS base
+RUN corepack enable && corepack prepare pnpm@9 --activate
+WORKDIR /app
+
+# Install dependencies
+FROM base AS deps
+COPY pnpm-lock.yaml pnpm-workspace.yaml package.json ./
+COPY packages/types/package.json ./packages/types/
+COPY packages/config/package.json ./packages/config/
+COPY packages/utils/package.json ./packages/utils/
+COPY packages/constants/package.json ./packages/constants/
+COPY packages/auth/package.json ./packages/auth/
+COPY packages/authorization/package.json ./packages/authorization/
+COPY packages/api-client/package.json ./packages/api-client/
+COPY packages/ui/package.json ./packages/ui/
+COPY packages/layout/package.json ./packages/layout/
+ARG APP_NAME
+COPY apps/${APP_NAME}/package.json ./apps/${APP_NAME}/
+RUN pnpm install --frozen-lockfile
+
+# Build
+FROM deps AS build
+COPY packages/ ./packages/
+ARG APP_NAME
+COPY apps/${APP_NAME}/ ./apps/${APP_NAME}/
+COPY tsconfig.base.json ./
+ENV NEXT_TELEMETRY_DISABLED=1
+RUN pnpm --filter @geo/${APP_NAME} run build
+
+# Production
+FROM node:20-alpine AS runner
+WORKDIR /app
+ENV NODE_ENV=production
+ENV NEXT_TELEMETRY_DISABLED=1
+
+RUN addgroup --system --gid 1001 nodejs
+RUN adduser --system --uid 1001 nextjs
+
+ARG APP_NAME
+COPY --from=build /app/apps/${APP_NAME}/.next/standalone ./
+COPY --from=build /app/apps/${APP_NAME}/.next/static ./apps/${APP_NAME}/.next/static
+COPY --from=build /app/apps/${APP_NAME}/public ./apps/${APP_NAME}/public
+
+USER nextjs
+
+CMD ["node", "apps/${APP_NAME}/server.js"]

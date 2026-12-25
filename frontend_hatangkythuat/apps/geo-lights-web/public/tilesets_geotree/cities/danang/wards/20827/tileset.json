@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8900805769694327,
+        0.27198064381761194,
+        1.8918089241678056,
+        0.27385858318617273,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20827",
+      "ten_xa": "Thăng Phú",
+      "sap_nhap": "Bình Phú, Bình Quế",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 48,
+      "dtich_km2": 60.5,
+      "dan_so": 17266,
+      "matdo_km2": 285.39,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

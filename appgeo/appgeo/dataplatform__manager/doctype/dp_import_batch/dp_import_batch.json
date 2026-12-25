@@ -1,0 +1,72 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-07-31 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "sector",
+    "facility_type",
+    "provider_unit",
+    "provider_unit_label",
+    "report_period",
+    "share_scope",
+    "import_mode",
+    "total_rows",
+    "created_count",
+    "updated_count",
+    "error_count",
+    "status",
+    "imported_by"
+  ],
+  "fields": [
+    {"fieldname": "sector", "fieldtype": "Data", "label": "Lĩnh vực (sector key)", "search_index": 1},
+    {"fieldname": "facility_type", "fieldtype": "Data", "label": "Loại cơ sở"},
+    {"fieldname": "provider_unit", "fieldtype": "Link", "options": "DP Data Provider", "label": "Đơn vị cung cấp", "search_index": 1},
+    {"fieldname": "provider_unit_label", "fieldtype": "Data", "label": "Tên đơn vị cung cấp (snapshot)"},
+    {"fieldname": "report_period", "fieldtype": "Data", "label": "Kỳ báo cáo", "search_index": 1},
+    {
+      "fieldname": "share_scope",
+      "fieldtype": "Select",
+      "label": "Phạm vi chia sẻ",
+      "options": "system\ncross_block\nunit_internal\nrestricted",
+      "default": "system"
+    },
+    {
+      "fieldname": "import_mode",
+      "fieldtype": "Select",
+      "label": "Chế độ nhập",
+      "options": "add\noverwrite",
+      "default": "overwrite"
+    },
+    {"fieldname": "total_rows", "fieldtype": "Int", "label": "Tổng số dòng", "default": "0"},
+    {"fieldname": "created_count", "fieldtype": "Int", "label": "Số dòng thêm mới", "default": "0"},
+    {"fieldname": "updated_count", "fieldtype": "Int", "label": "Số dòng ghi đè", "default": "0"},
+    {"fieldname": "error_count", "fieldtype": "Int", "label": "Số dòng lỗi", "default": "0"},
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Trạng thái",
+      "options": "completed\nfailed",
+      "default": "completed"
+    },
+    {"fieldname": "imported_by", "fieldtype": "Data", "label": "Người nhập", "search_index": 1}
+  ],
+  "links": [],
+  "modified": "2026-07-31 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Import Batch",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1, "delete": 1, "email": 1, "export": 1, "print": 1,
+      "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}

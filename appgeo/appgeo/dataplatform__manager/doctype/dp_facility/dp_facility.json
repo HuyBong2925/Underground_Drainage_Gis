@@ -1,0 +1,194 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "facility_name",
+    "facility_type",
+    "address",
+    "ward",
+    "phone",
+    "email",
+    "website",
+    "manager_name",
+    "license_ref",
+    "license_date",
+    "issued_by",
+    "license_images",
+    "is_active",
+    "latitude",
+    "longitude",
+    "altitude",
+    "cesium_color",
+    "cesium_label",
+    "cesium_model_url",
+    "model_3d_properties",
+    "polygon_geojson",
+    "extra_data",
+    "provider_unit",
+    "report_period",
+    "share_scope"
+  ],
+  "fields": [
+    {
+      "fieldname": "facility_name",
+      "fieldtype": "Data",
+      "label": "Tên cơ sở",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "facility_type",
+      "fieldtype": "Link",
+      "label": "Loại cơ sở",
+      "options": "DP Facility Type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "address",
+      "fieldtype": "Text",
+      "label": "Địa chỉ"
+    },
+    {
+      "fieldname": "ward",
+      "fieldtype": "Data",
+      "label": "Phường/Xã",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "label": "Điện thoại"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email"
+    },
+    {
+      "fieldname": "website",
+      "fieldtype": "Data",
+      "label": "Website"
+    },
+    {
+      "fieldname": "manager_name",
+      "fieldtype": "Data",
+      "label": "Người phụ trách"
+    },
+    {
+      "fieldname": "license_ref",
+      "fieldtype": "Data",
+      "label": "Số giấy phép / quyết định"
+    },
+    {
+      "fieldname": "license_date",
+      "fieldtype": "Date",
+      "label": "Ngày cấp"
+    },
+    {
+      "fieldname": "issued_by",
+      "fieldtype": "Data",
+      "label": "Cơ quan cấp"
+    },
+    {
+      "fieldname": "license_images",
+      "fieldtype": "JSON",
+      "label": "Ảnh giấy phép"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Đang hoạt động",
+      "default": "1",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "latitude",
+      "fieldtype": "Float",
+      "label": "Vĩ độ"
+    },
+    {
+      "fieldname": "longitude",
+      "fieldtype": "Float",
+      "label": "Kinh độ"
+    },
+    {
+      "fieldname": "altitude",
+      "fieldtype": "Float",
+      "label": "Độ cao"
+    },
+    {
+      "fieldname": "cesium_color",
+      "fieldtype": "Data",
+      "label": "Màu Cesium",
+      "default": "#F44336"
+    },
+    {
+      "fieldname": "cesium_label",
+      "fieldtype": "Data",
+      "label": "Nhãn Cesium"
+    },
+    {
+      "fieldname": "cesium_model_url",
+      "fieldtype": "Text",
+      "label": "URL Mô hình 3D (GLB)"
+    },
+    {
+      "fieldname": "model_3d_properties",
+      "fieldtype": "JSON",
+      "label": "Thuộc tính mô hình 3D"
+    },
+    {
+      "fieldname": "polygon_geojson",
+      "fieldtype": "Long Text",
+      "label": "Vùng bao (GeoJSON Polygon)"
+    },
+    {
+      "fieldname": "extra_data",
+      "fieldtype": "JSON",
+      "label": "Dữ liệu mở rộng (JSON)"
+    },
+    {
+      "fieldname": "provider_unit",
+      "fieldtype": "Link",
+      "options": "DP Data Provider",
+      "label": "Đơn vị cung cấp dữ liệu",
+      "search_index": 1
+    },
+    {
+      "fieldname": "report_period",
+      "fieldtype": "Data",
+      "label": "Kỳ báo cáo",
+      "search_index": 1,
+      "description": "VD: 2025-Q1"
+    },
+    {
+      "fieldname": "share_scope",
+      "fieldtype": "Select",
+      "label": "Phạm vi chia sẻ",
+      "options": "system\ncross_block\nunit_internal\nrestricted",
+      "default": "system",
+      "search_index": 1
+    }
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Facility",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1, "delete": 1, "email": 1, "export": 1, "print": 1,
+      "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}

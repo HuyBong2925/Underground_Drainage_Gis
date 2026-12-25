@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8913807425424136,
+        0.27085630271347644,
+        1.8932018714438228,
+        0.27242093802801204,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20364",
+      "ten_xa": "Chiên Đàn",
+      "sap_nhap": "Phú Thịnh, Tam Đàn, Tam Thái",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 28,
+      "dtich_km2": 48.63,
+      "dan_so": 32145,
+      "matdo_km2": 661.01,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

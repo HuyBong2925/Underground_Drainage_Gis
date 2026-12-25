@@ -1,0 +1,62 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-06-18 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "user",
+    "section",
+    "last_seen_at"
+  ],
+  "fields": [
+    {
+      "fieldname": "user",
+      "fieldtype": "Link",
+      "label": "Người dùng",
+      "options": "User",
+      "reqd": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "section",
+      "fieldtype": "Select",
+      "label": "Mục menu",
+      "options": "my\ndelegated",
+      "reqd": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "last_seen_at",
+      "fieldtype": "Datetime",
+      "label": "Xem lần cuối",
+      "reqd": 1
+    }
+  ],
+  "links": [],
+  "modified": "2026-06-18 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Work Menu Read",
+  "naming_rule": "Expression",
+  "autoname": "format:{user}__{section}",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 0,
+      "delete": 0,
+      "email": 0,
+      "export": 0,
+      "print": 0,
+      "read": 0,
+      "report": 0,
+      "role": "System Manager",
+      "share": 0,
+      "write": 0
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}

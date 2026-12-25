@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.874079799812877,
+        0.2746520971305916,
+        1.8782055138184963,
+        0.27951664391516556,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20455",
+      "ten_xa": "Tây Giang",
+      "sap_nhap": "Atiêng, Dang, Anông, Lăng",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 85,
+      "dtich_km2": 400.45,
+      "dan_so": 8629,
+      "matdo_km2": 21.55,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

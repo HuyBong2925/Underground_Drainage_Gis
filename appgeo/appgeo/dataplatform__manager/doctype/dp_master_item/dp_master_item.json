@@ -1,0 +1,44 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-05-29 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "master_key",
+    "code",
+    "label",
+    "scope",
+    "order_idx",
+    "is_active",
+    "extra_data"
+  ],
+  "fields": [
+    {"fieldname": "master_key", "fieldtype": "Data", "label": "Bảng master (key)",
+     "reqd": 1, "in_list_view": 1, "search_index": 1,
+     "description": "VD: nganh_hang, khu_vuc, loai_kh"},
+    {"fieldname": "code", "fieldtype": "Data", "label": "Mã", "search_index": 1},
+    {"fieldname": "label", "fieldtype": "Data", "label": "Nhãn",
+     "reqd": 1, "in_list_view": 1},
+    {"fieldname": "scope", "fieldtype": "Data", "label": "Phạm vi",
+     "description": "Tuỳ chọn: chỉ áp dụng trong scope (vd 1 chợ cụ thể)"},
+    {"fieldname": "order_idx", "fieldtype": "Int", "label": "Thứ tự", "default": "0"},
+    {"fieldname": "is_active", "fieldtype": "Check", "label": "Đang dùng", "default": "1"},
+    {"fieldname": "extra_data", "fieldtype": "JSON", "label": "Dữ liệu mở rộng"}
+  ],
+  "links": [],
+  "modified": "2026-05-29 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Master Item",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1,
+     "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1}
+  ],
+  "sort_field": "order_idx",
+  "sort_order": "ASC",
+  "states": [],
+  "track_changes": 0
+}

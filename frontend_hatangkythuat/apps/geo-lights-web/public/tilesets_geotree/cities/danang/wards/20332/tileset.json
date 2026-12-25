@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8851850505906365,
+        0.2779501410983301,
+        1.888204592369634,
+        0.27916707191928325,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20332",
+      "ten_xa": "Hòa Tiến",
+      "sap_nhap": "Hòa Khương, Hòa Tiến",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 14,
+      "dtich_km2": 65.9,
+      "dan_so": 38823,
+      "matdo_km2": 589.12,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

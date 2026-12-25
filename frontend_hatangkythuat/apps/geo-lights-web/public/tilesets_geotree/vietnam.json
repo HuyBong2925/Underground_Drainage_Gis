@@ -1,0 +1,46 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 50000,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.782679297987008,
+        0.1494001839707146,
+        1.9104373992329928,
+        0.4082325120414737,
+        0,
+        3143
+      ]
+    },
+    "geometricError": 10000,
+    "refine": "ADD",
+    "extras": {
+      "name": "Việt Nam",
+      "description": "Root node Vietnam"
+    },
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.8711769158410814,
+            0.2609496917061085,
+            1.968335817374641,
+            0.29882000289551414,
+            0,
+            1500
+          ]
+        },
+        "geometricError": 1000,
+        "content": {
+          "uri": "cities/danang/danang.json"
+        },
+        "extras": {
+          "name": "Thành phố Đà Nẵng",
+          "code": "48"
+        }
+      }
+    ]
+  }
+}

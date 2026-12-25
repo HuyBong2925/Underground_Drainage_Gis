@@ -1,0 +1,179 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-06-17 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "assignee",
+    "assigner",
+    "assignment_source",
+    "dedup_key",
+    "source_entity_type",
+    "source_entity_id",
+    "sector_key",
+    "sector_name",
+    "facility",
+    "facility_name",
+    "sub_table_key",
+    "sub_table_label",
+    "title",
+    "description",
+    "status",
+    "priority",
+    "due_date",
+    "assigned_at",
+    "completed_at"
+  ],
+  "fields": [
+    {
+      "fieldname": "assignee",
+      "fieldtype": "Link",
+      "label": "Người nhận",
+      "options": "User",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "assigner",
+      "fieldtype": "Link",
+      "label": "Người giao",
+      "options": "User",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "assignment_source",
+      "fieldtype": "Data",
+      "label": "Nguồn phân công",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1,
+      "description": "Mã nguồn mở rộng: facility_sub_table, facility_full_edit, sector_edit, sector_admin, ..."
+    },
+    {
+      "fieldname": "dedup_key",
+      "fieldtype": "Data",
+      "label": "Khóa đồng bộ",
+      "unique": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "source_entity_type",
+      "fieldtype": "Data",
+      "label": "Loại đối tượng nguồn"
+    },
+    {
+      "fieldname": "source_entity_id",
+      "fieldtype": "Data",
+      "label": "Mã đối tượng nguồn"
+    },
+    {
+      "fieldname": "sector_key",
+      "fieldtype": "Data",
+      "label": "Mã lĩnh vực",
+      "search_index": 1
+    },
+    {
+      "fieldname": "sector_name",
+      "fieldtype": "Data",
+      "label": "Lĩnh vực"
+    },
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Cơ sở",
+      "options": "DP Facility",
+      "search_index": 1
+    },
+    {
+      "fieldname": "facility_name",
+      "fieldtype": "Data",
+      "label": "Tên cơ sở",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "sub_table_key",
+      "fieldtype": "Data",
+      "label": "Mã bảng con",
+      "search_index": 1
+    },
+    {
+      "fieldname": "sub_table_label",
+      "fieldtype": "Data",
+      "label": "Tên bảng con"
+    },
+    {
+      "fieldname": "title",
+      "fieldtype": "Data",
+      "label": "Tiêu đề",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Mô tả"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Trạng thái",
+      "options": "assigned\nin_progress\ndone\ncancelled",
+      "default": "assigned",
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "priority",
+      "fieldtype": "Select",
+      "label": "Ưu tiên",
+      "options": "normal\nhigh",
+      "default": "normal"
+    },
+    {
+      "fieldname": "due_date",
+      "fieldtype": "Date",
+      "label": "Hạn hoàn thành",
+      "search_index": 1
+    },
+    {
+      "fieldname": "assigned_at",
+      "fieldtype": "Datetime",
+      "label": "Thời gian giao",
+      "search_index": 1
+    },
+    {
+      "fieldname": "completed_at",
+      "fieldtype": "Datetime",
+      "label": "Hoàn thành lúc"
+    }
+  ],
+  "links": [],
+  "modified": "2026-06-17 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Work Assignment",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 0,
+      "delete": 0,
+      "email": 0,
+      "export": 0,
+      "print": 0,
+      "read": 0,
+      "report": 0,
+      "role": "System Manager",
+      "share": 0,
+      "write": 0
+    }
+  ],
+  "sort_field": "assigned_at",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}

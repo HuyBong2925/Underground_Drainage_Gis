@@ -1,0 +1,87 @@
+version: '3.8'
+
+# Full stack compose with all services for testing/staging
+# Usage: docker compose -f docker-compose.yml -f docker-compose.apps.yml up
+
+services:
+  # ========================
+  # API Gateway
+  # ========================
+  api-gateway:
+    build:
+      context: ../../
+      dockerfile: infra/docker/Dockerfile.api
+      args:
+        APP_NAME: api-gateway
+    container_name: geo_api_gateway
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      DATABASE_URL: postgresql://geo_user:geo_password@postgres:5432/geo_db
+      KEYCLOAK_URL: http://keycloak:8080
+      KEYCLOAK_REALM: geo-realm
+      ADMIN_API_URL: http://admin-api:3001
+      APP_A_API_URL: http://app-a-api:3002
+      APP_B_API_URL: http://app-b-api:3003
+    depends_on:
+      - postgres
+      - keycloak
+
+  # ========================
+  # Admin API
+  # ========================
+  admin-api:
+    build:
+      context: ../../
+      dockerfile: infra/docker/Dockerfile.api
+      args:
+        APP_NAME: admin-api
+    container_name: geo_admin_api
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      PORT: 3001
+      DATABASE_URL: postgresql://geo_user:geo_password@postgres:5432/geo_db
+    depends_on:
+      - postgres
+
+  # ========================
+  # App A API
+  # ========================
+  app-a-api:
+    build:
+      context: ../../
+      dockerfile: infra/docker/Dockerfile.api
+      args:
+        APP_NAME: app-a-api
+    container_name: geo_app_a_api
+    restart: unless-stopped
+    ports:
+      - "3002:3002"
+    environment:
+      PORT: 3002
+      DATABASE_URL: postgresql://geo_user:geo_password@postgres:5432/geo_db
+    depends_on:
+      - postgres
+
+  # ========================
+  # App B API
+  # ========================
+  app-b-api:
+    build:
+      context: ../../
+      dockerfile: infra/docker/Dockerfile.api
+      args:
+        APP_NAME: app-b-api
+    container_name: geo_app_b_api
+    restart: unless-stopped
+    ports:
+      - "3003:3003"
+    environment:
+      PORT: 3003
+      DATABASE_URL: postgresql://geo_user:geo_password@postgres:5432/geo_db
+    depends_on:
+      - postgres

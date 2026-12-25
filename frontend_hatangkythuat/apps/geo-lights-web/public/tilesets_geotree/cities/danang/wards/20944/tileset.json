@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8865070502325596,
+        0.26184272432447714,
+        1.8888425800244084,
+        0.2661396725830095,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20944",
+      "ten_xa": "Nam Trà My",
+      "sap_nhap": "Trà Mai, Trà Don",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 39,
+      "dtich_km2": 178.31,
+      "dan_so": 7395,
+      "matdo_km2": 41.47,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

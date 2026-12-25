@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8837053255442104,
+        0.27436437960340054,
+        1.8867910676617365,
+        0.2765739489831328,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20542",
+      "ten_xa": "Phú Thuận",
+      "sap_nhap": "Đại Tân, Đại Thắng, Đại Chánh, Đại Thạnh ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 73,
+      "dtich_km2": 130.89,
+      "dan_so": 27575,
+      "matdo_km2": 210.67,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

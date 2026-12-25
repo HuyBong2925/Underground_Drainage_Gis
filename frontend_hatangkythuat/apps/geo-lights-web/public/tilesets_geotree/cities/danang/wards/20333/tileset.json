@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.945194671355372,
+        0.27938679141881667,
+        1.968335817374641,
+        0.29882000289551525,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20333",
+      "ten_xa": "Hoàng Sa",
+      "sap_nhap": "Hoàng Sa",
+      "tru_so": "đang cập nhật",
+      "loai": "Đặc khu",
+      "cap": 2,
+      "stt": 16,
+      "dtich_km2": 350,
+      "dan_so": 0,
+      "matdo_km2": 0,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

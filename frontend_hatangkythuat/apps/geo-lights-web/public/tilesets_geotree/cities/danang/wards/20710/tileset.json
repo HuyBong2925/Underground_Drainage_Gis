@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8766618050016928,
+        0.2715144838276961,
+        1.8829561255095002,
+        0.27536525611624907,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20710",
+      "ten_xa": "Bến Giằng",
+      "sap_nhap": "Cà Dy, Tà Bhing, Tà Pơơ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 75,
+      "dtich_km2": 535.96,
+      "dan_so": 8277,
+      "matdo_km2": 15.44,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

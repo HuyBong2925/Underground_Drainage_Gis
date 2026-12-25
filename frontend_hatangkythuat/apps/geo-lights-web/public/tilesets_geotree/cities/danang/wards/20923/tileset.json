@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8866437269662832,
+        0.2648141124694127,
+        1.8902001669297799,
+        0.26773666630187676,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20923",
+      "ten_xa": "Trà Tân",
+      "sap_nhap": "Trà Giác, Trà Tân",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 36,
+      "dtich_km2": 183.08,
+      "dan_so": 6293,
+      "matdo_km2": 34.37,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

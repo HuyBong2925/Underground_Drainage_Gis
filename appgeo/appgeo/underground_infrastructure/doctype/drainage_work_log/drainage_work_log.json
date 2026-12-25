@@ -1,0 +1,143 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "work_log_code",
+    "work_order",
+    "log_datetime",
+    "executor_name",
+    "execution_team",
+    "action_type",
+    "component_replaced_type",
+    "component_replaced",
+    "sediment_volume_m3",
+    "material_used",
+    "work_result",
+    "progress_percent",
+    "issue_found",
+    "before_images",
+    "after_images"
+  ],
+  "fields": [
+    {
+      "fieldname": "work_log_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Work Log Code",
+      "read_only": 1,
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "work_order",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Work Order",
+      "options": "Underground Work Order"
+    },
+    {
+      "fieldname": "log_datetime",
+      "fieldtype": "Datetime",
+      "label": "Log Datetime"
+    },
+    {
+      "fieldname": "executor_name",
+      "fieldtype": "Data",
+      "label": "Executor Name"
+    },
+    {
+      "fieldname": "execution_team",
+      "fieldtype": "Data",
+      "label": "Execution Team"
+    },
+    {
+      "fieldname": "action_type",
+      "fieldtype": "Data",
+      "label": "Action Type"
+    },
+    {
+      "default": "Underground Replaced Component",
+      "fieldname": "component_replaced_type",
+      "fieldtype": "Select",
+      "hidden": 1,
+      "label": "Component Replaced Type",
+      "options": "Underground Replaced Component"
+    },
+    {
+      "fieldname": "component_replaced",
+      "fieldtype": "Dynamic Link",
+      "label": "Component Replaced",
+      "options": "component_replaced_type"
+    },
+    {
+      "fieldname": "sediment_volume_m3",
+      "fieldtype": "Float",
+      "label": "Sediment Volume (m³)"
+    },
+    {
+      "fieldname": "material_used",
+      "fieldtype": "Small Text",
+      "label": "Material Used"
+    },
+    {
+      "fieldname": "work_result",
+      "fieldtype": "Small Text",
+      "label": "Work Result"
+    },
+    {
+      "fieldname": "progress_percent",
+      "fieldtype": "Percent",
+      "label": "Progress (%)"
+    },
+    {
+      "fieldname": "issue_found",
+      "fieldtype": "Small Text",
+      "label": "Issue Found"
+    },
+    {
+      "fieldname": "before_images",
+      "fieldtype": "Table",
+      "label": "Before Images",
+      "options": "Drainage Work Log Before Image"
+    },
+    {
+      "fieldname": "after_images",
+      "fieldtype": "Table",
+      "label": "After Images",
+      "options": "Drainage Work Log After Image"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Drainage Work Log",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "work_log_code"
+}

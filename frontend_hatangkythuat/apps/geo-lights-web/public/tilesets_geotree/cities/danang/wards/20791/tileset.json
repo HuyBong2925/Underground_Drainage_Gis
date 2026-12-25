@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.890375101280707,
+        0.2733553174963599,
+        1.891967312797424,
+        0.27548409558501696,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20791",
+      "ten_xa": "Thăng Bình",
+      "sap_nhap": "Hà Lam, Bình Nguyên, Bình Quý, Bình Phục",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 44,
+      "dtich_km2": 68.91,
+      "dan_so": 54415,
+      "matdo_km2": 789.65,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8887537602187747,
+        0.27210150786831194,
+        1.8909120867316678,
+        0.27408811143610234,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20818",
+      "ten_xa": "Đồng Dương",
+      "sap_nhap": "Bình Lãnh, Bình Trị, Bình Định (xã Bình Định Bắc, xã Bình Định Nam)",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 49,
+      "dtich_km2": 76.49,
+      "dan_so": 24773,
+      "matdo_km2": 323.87,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

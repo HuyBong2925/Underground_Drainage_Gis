@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8840679002430203,
+        0.277822225917452,
+        1.8878242502190394,
+        0.2796482068341801,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20320",
+      "ten_xa": "Hòa Vang",
+      "sap_nhap": "Hòa Phong, Hòa Phú thành",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 13,
+      "dtich_km2": 107.61,
+      "dan_so": 26712,
+      "matdo_km2": 248.23,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

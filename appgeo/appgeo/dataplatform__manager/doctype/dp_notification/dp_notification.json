@@ -1,0 +1,136 @@
+{
+    "actions": [],
+    "allow_rename": 0,
+    "creation": "2026-06-22 00:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "recipient",
+        "sender",
+        "notif_type",
+        "title",
+        "message",
+        "ref_doctype",
+        "ref_name",
+        "ref_label",
+        "sector_key",
+        "facility",
+        "sub_table_key",
+        "row_name",
+        "is_read",
+        "read_at"
+    ],
+    "fields": [
+        {
+            "fieldname": "recipient",
+            "fieldtype": "Data",
+            "label": "Người nhận",
+            "in_list_view": 1,
+            "search_index": 1,
+            "reqd": 1
+        },
+        {
+            "fieldname": "sender",
+            "fieldtype": "Data",
+            "label": "Người gửi",
+            "in_list_view": 1
+        },
+        {
+            "fieldname": "notif_type",
+            "fieldtype": "Select",
+            "label": "Loại",
+            "options": "info\nassign\nstatus\nacceptance",
+            "in_list_view": 1,
+            "search_index": 1
+        },
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Tiêu đề",
+            "in_list_view": 1
+        },
+        {
+            "fieldname": "message",
+            "fieldtype": "Long Text",
+            "label": "Nội dung"
+        },
+        {
+            "fieldname": "ref_doctype",
+            "fieldtype": "Data",
+            "label": "DocType tham chiếu"
+        },
+        {
+            "fieldname": "ref_name",
+            "fieldtype": "Data",
+            "label": "Tên tham chiếu"
+        },
+        {
+            "fieldname": "ref_label",
+            "fieldtype": "Data",
+            "label": "Nhãn tham chiếu"
+        },
+        {
+            "fieldname": "sector_key",
+            "fieldtype": "Data",
+            "label": "Lĩnh vực",
+            "search_index": 1
+        },
+        {
+            "fieldname": "facility",
+            "fieldtype": "Data",
+            "label": "Cơ sở"
+        },
+        {
+            "fieldname": "sub_table_key",
+            "fieldtype": "Data",
+            "label": "Bảng con"
+        },
+        {
+            "fieldname": "row_name",
+            "fieldtype": "Data",
+            "label": "Dòng"
+        },
+        {
+            "fieldname": "is_read",
+            "fieldtype": "Check",
+            "label": "Đã đọc",
+            "default": "0",
+            "search_index": 1
+        },
+        {
+            "fieldname": "read_at",
+            "fieldtype": "Datetime",
+            "label": "Thời gian đọc"
+        }
+    ],
+    "index_web_pages_for_search": 0,
+    "istable": 0,
+    "links": [],
+    "modified": "2026-06-22 00:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Dataplatform  Manager",
+    "name": "DP Notification",
+    "naming_rule": "By fieldname",
+    "autoname": "field:name",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "role": "System Manager",
+            "read": 1,
+            "write": 1,
+            "create": 1,
+            "delete": 1,
+            "permlevel": 0
+        },
+        {
+            "role": "All",
+            "read": 1,
+            "write": 1,
+            "create": 1,
+            "permlevel": 0
+        }
+    ],
+    "sort_field": "creation",
+    "sort_order": "DESC",
+    "track_changes": 0
+}

@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8892622095364657,
+        0.27597725581846044,
+        1.8913485412177142,
+        0.2769466989514806,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20599",
+      "ten_xa": "Nam Phước",
+      "sap_nhap": "Nam Phước, Duy Phước, Duy Vinh",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 56,
+      "dtich_km2": 38.85,
+      "dan_so": 53498,
+      "matdo_km2": 1377.04,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

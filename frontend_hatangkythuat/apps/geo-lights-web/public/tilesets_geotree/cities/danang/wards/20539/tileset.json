@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8851818740913981,
+        0.27634848735035994,
+        1.8869614117967317,
+        0.2770704951553255,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20539",
+      "ten_xa": "Vu Gia",
+      "sap_nhap": "Đại Phong, Đại Minh, Đại Cường",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 72,
+      "dtich_km2": 25.12,
+      "dan_so": 27649,
+      "matdo_km2": 1100.68,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

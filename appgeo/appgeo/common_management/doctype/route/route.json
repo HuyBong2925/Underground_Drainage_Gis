@@ -1,0 +1,89 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-04-03 02:22:13.674482",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "route_code",
+    "route_name",
+    "route_type",
+    "ward_name",
+    "length_km",
+    "description",
+    "is_active"
+  ],
+  "fields": [
+    {
+      "fieldname": "route_code",
+      "fieldtype": "Data",
+      "label": "Route Code",
+      "reqd": 1,
+      "in_list_view": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "route_name",
+      "fieldtype": "Data",
+      "label": "Route Name",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "route_type",
+      "fieldtype": "Select",
+      "label": "Route Type",
+      "options": "Main Road\nBranch Road\nAlley\nMedian Strip"
+    },
+    {
+      "fieldname": "ward_name",
+      "fieldtype": "Data",
+      "label": "Ward Name"
+    },
+    {
+      "fieldname": "length_km",
+      "fieldtype": "Float",
+      "label": "Length (km)"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": "1"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-04-03 02:22:13.674487",
+  "modified_by": "Administrator",
+  "module": "Common Management",
+  "name": "Route",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "autoname": "field:route_code",
+  "title_field": "route_name"
+}

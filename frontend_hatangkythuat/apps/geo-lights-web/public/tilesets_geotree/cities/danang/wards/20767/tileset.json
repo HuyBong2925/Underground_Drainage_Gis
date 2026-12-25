@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8867023176692725,
+        0.270376319715886,
+        1.8894576864126886,
+        0.27304588807327423,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20767",
+      "ten_xa": "Việt An",
+      "sap_nhap": "Thăng Phước, Bình Sơn, Quế Thọ, Bình Lâm",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 88,
+      "dtich_km2": 150.17,
+      "dan_so": 26196,
+      "matdo_km2": 174.44,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

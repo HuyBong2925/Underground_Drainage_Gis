@@ -1,0 +1,38 @@
+# Multi-stage build for NestJS API services
+FROM node:20-alpine AS base
+RUN corepack enable && corepack prepare pnpm@9 --activate
+WORKDIR /app
+
+# Install dependencies
+FROM base AS deps
+COPY pnpm-lock.yaml pnpm-workspace.yaml package.json ./
+COPY packages/types/package.json ./packages/types/
+COPY packages/config/package.json ./packages/config/
+COPY packages/utils/package.json ./packages/utils/
+COPY packages/constants/package.json ./packages/constants/
+COPY db/package.json ./db/
+ARG APP_NAME
+COPY apps/${APP_NAME}/package.json ./apps/${APP_NAME}/
+RUN pnpm install --frozen-lockfile
+
+# Build
+FROM deps AS build
+COPY packages/ ./packages/
+COPY db/ ./db/
+ARG APP_NAME
+COPY apps/${APP_NAME}/ ./apps/${APP_NAME}/
+COPY tsconfig.base.json ./
+RUN pnpm --filter @geo/${APP_NAME} run build
+
+# Production
+FROM node:20-alpine AS runner
+RUN corepack enable && corepack prepare pnpm@9 --activate
+WORKDIR /app
+ENV NODE_ENV=production
+
+ARG APP_NAME
+COPY --from=build /app/apps/${APP_NAME}/dist ./dist
+COPY --from=build /app/apps/${APP_NAME}/package.json ./
+COPY --from=build /app/node_modules ./node_modules
+
+CMD ["node", "dist/main.js"]

@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "streetlight_asset",
+  "light_code",
+  "note"
+ ],
+ "fields": [
+  {
+   "fieldname": "streetlight_asset",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Đèn đường",
+   "options": "Streetlight Asset",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "streetlight_asset.light_code",
+   "fieldname": "light_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã đèn",
+   "read_only": 1
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Ghi chú"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Inspection Light",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

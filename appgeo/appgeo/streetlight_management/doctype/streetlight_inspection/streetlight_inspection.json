@@ -1,0 +1,154 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "inspection_code",
+  "inspection_date",
+  "inspection_type",
+  "inspection_unit",
+  "inspector_name",
+  "electrical_status",
+  "pole_condition",
+  "wiring_condition",
+  "safety_level",
+  "recommended_action",
+  "status",
+  "description",
+  "generate_incident",
+  "next_inspection_date",
+  "inspection_lights",
+  "inspection_images"
+ ],
+ "fields": [
+  {
+   "fieldname": "inspection_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã kiểm tra",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ngày kiểm tra",
+   "reqd": 1
+  },
+  {
+   "fieldname": "inspection_type",
+   "fieldtype": "Select",
+   "label": "Loại kiểm tra",
+   "options": "Routine\nEmergency\nPeriodic\nHandover"
+  },
+  {
+   "fieldname": "inspection_unit",
+   "fieldtype": "Link",
+   "label": "Đơn vị kiểm tra",
+   "options": "Unit"
+  },
+  {
+   "fieldname": "inspector_name",
+   "fieldtype": "Data",
+   "label": "Người kiểm tra"
+  },
+  {
+   "fieldname": "electrical_status",
+   "fieldtype": "Select",
+   "label": "Tình trạng điện",
+   "options": "Good\nDim\nFlickering\nOut\nDamaged"
+  },
+  {
+   "fieldname": "pole_condition",
+   "fieldtype": "Select",
+   "label": "Tình trạng cột",
+   "options": "Good\nRust\nDamaged\nLeaning\nBroken"
+  },
+  {
+   "fieldname": "wiring_condition",
+   "fieldtype": "Select",
+   "label": "Tình trạng dây",
+   "options": "Good\nWorn\nExposed\nDamaged"
+  },
+  {
+   "fieldname": "safety_level",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mức an toàn",
+   "options": "Good\nNeeds Attention\nFaulty\nCritical"
+  },
+  {
+   "fieldname": "recommended_action",
+   "fieldtype": "Select",
+   "label": "Hành động đề xuất",
+   "options": "None\nClean\nRepair\nReplace\nUrgent Replacement"
+  },
+  {
+   "default": "Mới tiếp nhận",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trạng thái",
+   "options": "Mới tiếp nhận\nĐã lên kế hoạch\nĐã phân công\nĐã xử lý\nĐã đóng"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Mô tả"
+  },
+  {
+   "default": "0",
+   "fieldname": "generate_incident",
+   "fieldtype": "Check",
+   "label": "Tạo sự cố"
+  },
+  {
+   "fieldname": "next_inspection_date",
+   "fieldtype": "Date",
+   "label": "Ngày KT tiếp theo"
+  },
+  {
+   "fieldname": "inspection_lights",
+   "fieldtype": "Table",
+   "label": "Đèn kiểm tra",
+   "options": "Streetlight Inspection Light"
+  },
+  {
+   "fieldname": "inspection_images",
+   "fieldtype": "Table",
+   "label": "Hình ảnh",
+   "options": "Streetlight Inspection Image"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Inspection",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

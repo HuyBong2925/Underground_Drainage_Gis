@@ -1,0 +1,82 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+apps/admin-api/node_modules
+apps/admin-api/wwwroot
+apps/api-gateway/node_modules
+apps/app-a-api/node_modules
+apps/app-b-api/node_modules
+db/node_modules
+apps/admin-web/node_modules
+apps/app-a-web/node_modules
+apps/app-b-web/node_modules
+apps/admin-api/dist
+apps/api-gateway/dist
+apps/app-a-api/dist
+apps/app-b-api/dist
+apps/admin-web/.next
+apps/app-a-web/.next
+apps/app-b-web/.next
+packages/api-client/node_modules
+packages/auth/node_modules
+packages/authorization/node_modules
+packages/config/node_modules
+packages/constants/node_modules
+packages/layout/node_modules
+packages/theme/node_modules
+packages/types/node_modules
+packages/ui/node_modules
+packages/utils/node_modules
+apps/map/terriajs/dist
+apps/map/terriajs/.vscode
+apps/map/TerriaMap/.yalc
+apps/map/TerriaMap/node_modules
+apps/map/TerriaMap/backend/node_modules
+apps/map/TerriaMap/wwwroot/Help
+apps/map/TerriaMap/cesiumcode
+apps/map/TerriaMap/.yarn
+apps/map/TerriaMap/terriajs-server.log
+apps/map/TerriaMap/wwwroot/app
+apps/map/TerriaMap/wwwroot/admin
+apps/map/TerriaMap/wwwroot/app/asset-manifest.json
+apps/geo-tree-web/.next
+apps/geo-tree-web/node_modules
+apps/geo-tree-web/.next
+apps/geo-tree-web/node_modules
+apps/geo-drainage-web/node_modules
+apps/geo-drainage-web/.next
+apps/geo-lights-web/.next
+apps/geo-drainage-web/public/tilesets_geotree/logs

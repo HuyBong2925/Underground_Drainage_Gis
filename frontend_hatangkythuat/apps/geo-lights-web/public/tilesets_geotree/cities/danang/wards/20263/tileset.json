@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8886848895264912,
+        0.28062674313260405,
+        1.8908626590072521,
+        0.2819684475417817,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20263",
+      "ten_xa": "Sơn Trà",
+      "sap_nhap": "Thọ Quang, Nại Hiên Đông, Mân Thái ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 6,
+      "dtich_km2": 56.03,
+      "dan_so": 86890,
+      "matdo_km2": 1550.78,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

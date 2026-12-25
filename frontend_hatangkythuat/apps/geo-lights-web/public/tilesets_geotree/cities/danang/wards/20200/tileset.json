@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.886422873002736,
+        0.279621555656503,
+        1.8880764677492452,
+        0.2808142438541456,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20200",
+      "ten_xa": "Hòa Khánh",
+      "sap_nhap": "Hòa Khánh Nam, Hòa Minh, Hòa Sơn ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 8,
+      "dtich_km2": 40.93,
+      "dan_so": 112518,
+      "matdo_km2": 2749.03,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

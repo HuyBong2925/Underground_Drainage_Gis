@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8843691091653296,
+        0.2686409562939208,
+        1.8875959087930012,
+        0.27183305877606284,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20770",
+      "ten_xa": "Phước Trà",
+      "sap_nhap": "Sông Trà, Phước Gia, Phước Trà",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 89,
+      "dtich_km2": 196.22,
+      "dan_so": 6933,
+      "matdo_km2": 35.33,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

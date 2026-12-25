@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8856339143676644,
+        0.28033022914598227,
+        1.8876748325817765,
+        0.2816872575459935,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20197",
+      "ten_xa": "Liên Chiểu",
+      "sap_nhap": "Hòa Khánh Bắc, Hòa Liên (1 phần)",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 10,
+      "dtich_km2": 41.19,
+      "dan_so": 70628,
+      "matdo_km2": 1714.69,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

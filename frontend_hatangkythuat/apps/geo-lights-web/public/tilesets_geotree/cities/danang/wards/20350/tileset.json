@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8931568943089983,
+        0.27064148758914164,
+        1.8941139979642072,
+        0.27180443537633003,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20350",
+      "ten_xa": "Hương Trà",
+      "sap_nhap": "An Sơn, Hòa Hương, Tam Ngọc",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 25,
+      "dtich_km2": 14.64,
+      "dan_so": 33523,
+      "matdo_km2": 2289.82,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

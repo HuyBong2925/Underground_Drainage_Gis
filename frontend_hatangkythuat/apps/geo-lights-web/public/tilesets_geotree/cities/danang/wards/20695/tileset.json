@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8788698733982683,
+        0.27371424445703213,
+        1.88300024743299,
+        0.27626659650185675,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20695",
+      "ten_xa": "Thạnh Mỹ",
+      "sap_nhap": "Thạnh Mỹ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 74,
+      "dtich_km2": 207.28,
+      "dan_so": 9072,
+      "matdo_km2": 43.77,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

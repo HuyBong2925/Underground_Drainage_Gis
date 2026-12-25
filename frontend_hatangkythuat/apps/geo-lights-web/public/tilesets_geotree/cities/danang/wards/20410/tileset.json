@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8902557207598707,
+        0.2767146574274285,
+        1.8912596515989104,
+        0.2772645583148539,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20410",
+      "ten_xa": "Hội An",
+      "sap_nhap": "Minh An, Cẩm Phô, Sơn Phong, Cẩm Nam, Cẩm Kim ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 65,
+      "dtich_km2": 10.81,
+      "dan_so": 37222,
+      "matdo_km2": 3443.29,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

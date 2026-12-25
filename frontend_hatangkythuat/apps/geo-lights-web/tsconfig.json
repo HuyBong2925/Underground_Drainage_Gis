@@ -1,0 +1,61 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@core/*": [
+        "../../packages/theme/src/@core/*"
+      ],
+      "@layouts/*": [
+        "../../packages/theme/src/@layouts/*"
+      ],
+      "@menu/*": [
+        "../../packages/theme/src/@menu/*"
+      ],
+      "@assets/*": [
+        "../../packages/theme/src/assets/*"
+      ],
+      "@components/*": [
+        "../../packages/theme/src/components/*"
+      ],
+      "@configs/*": [
+        "../../packages/theme/src/configs/*"
+      ],
+      "@views/*": [
+        "../../packages/theme/src/views/*"
+      ],
+      "@lib/*": [
+        "../../packages/theme/src/lib/*"
+      ]
+    },
+    "noEmit": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "strict": false,
+    "isolatedModules": true,
+    "allowJs": true
+  },
+  "include": [
+    "next.config.js",
+    "tailwind.config.ts",
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "src/assets/iconify-icons/bundle-icons-css.ts"
+  ]
+}

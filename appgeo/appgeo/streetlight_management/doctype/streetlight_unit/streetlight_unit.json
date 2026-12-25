@@ -1,0 +1,107 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "unit_code",
+    "unit_name",
+    "unit_type",
+    "contact_person",
+    "phone_number",
+    "email",
+    "address",
+    "is_active",
+    "description"
+  ],
+  "fields": [
+    {
+      "fieldname": "unit_code",
+      "fieldtype": "Data",
+      "label": "Mã đơn vị",
+      "reqd": 1,
+      "in_list_view": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "unit_name",
+      "fieldtype": "Data",
+      "label": "Tên đơn vị",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "unit_type",
+      "fieldtype": "Select",
+      "label": "Loại đơn vị",
+      "options": "Government Management Office\nExecution Unit\nSupervision Unit\nManagement Unit",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "contact_person",
+      "fieldtype": "Data",
+      "label": "Người liên hệ"
+    },
+    {
+      "fieldname": "phone_number",
+      "fieldtype": "Data",
+      "label": "Số điện thoại"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email"
+    },
+    {
+      "fieldname": "address",
+      "fieldtype": "Small Text",
+      "label": "Địa chỉ"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Đang hoạt động",
+      "default": "1",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Mô tả"
+    }
+  ],
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Streetlight Management",
+  "name": "Streetlight Unit",
+  "naming_rule": "By fieldname",
+  "autoname": "field:unit_code",
+  "title_field": "unit_name",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "delete": 0,
+      "read": 1,
+      "role": "All",
+      "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 0
+}

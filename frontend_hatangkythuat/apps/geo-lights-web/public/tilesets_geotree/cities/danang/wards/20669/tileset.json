@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.882117756603304,
+        0.27116606374912117,
+        1.8866963311899385,
+        0.2748183746484289,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20669",
+      "ten_xa": "Quế Phước",
+      "sap_nhap": "Quế Lâm, Phước Ninh, Ninh Phước",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 54,
+      "dtich_km2": 359.11,
+      "dan_so": 14162,
+      "matdo_km2": 39.44,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

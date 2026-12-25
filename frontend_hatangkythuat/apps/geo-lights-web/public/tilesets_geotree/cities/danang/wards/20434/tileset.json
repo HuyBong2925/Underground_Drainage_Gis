@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.892231143748473,
+        0.2775525725480181,
+        1.8944428354485754,
+        0.2789042672218353,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20434",
+      "ten_xa": "Tân Hiệp",
+      "sap_nhap": "Tân Hiệp",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 68,
+      "dtich_km2": 16.43,
+      "dan_so": 2614,
+      "matdo_km2": 159.1,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8877466877870812,
+        0.27950100576506753,
+        1.8884251496272093,
+        0.28039129821650915,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20305",
+      "ten_xa": "An Khê",
+      "sap_nhap": "Hòa An, Hòa Phát, An Khê",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 4,
+      "dtich_km2": 12.36,
+      "dan_so": 93625,
+      "matdo_km2": 7574.84,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

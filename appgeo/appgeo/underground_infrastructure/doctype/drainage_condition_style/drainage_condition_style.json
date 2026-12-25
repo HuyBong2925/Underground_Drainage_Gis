@@ -1,0 +1,129 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-06 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "condition_level",
+    "display_name",
+    "color",
+    "line_color",
+    "icon_color",
+    "polygon_fill_color",
+    "polygon_stroke_color",
+    "badge_text",
+    "badge_color",
+    "z_index",
+    "blink",
+    "is_active"
+  ],
+  "fields": [
+    {
+      "fieldname": "condition_level",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Condition Level",
+      "options": "Drain Condition Level",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "display_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Display Name"
+    },
+    {
+      "fieldname": "color",
+      "fieldtype": "Data",
+      "label": "Color",
+      "description": "Màu tổng quát (Hex), e.g. #4CAF50"
+    },
+    {
+      "fieldname": "line_color",
+      "fieldtype": "Data",
+      "label": "Line Color",
+      "description": "Override màu line khi ở trạng thái này"
+    },
+    {
+      "fieldname": "icon_color",
+      "fieldtype": "Data",
+      "label": "Icon Color",
+      "description": "Override màu icon/billboard"
+    },
+    {
+      "fieldname": "polygon_fill_color",
+      "fieldtype": "Data",
+      "label": "Polygon Fill Color"
+    },
+    {
+      "fieldname": "polygon_stroke_color",
+      "fieldtype": "Data",
+      "label": "Polygon Stroke Color"
+    },
+    {
+      "fieldname": "badge_text",
+      "fieldtype": "Data",
+      "label": "Badge Text",
+      "description": "e.g. !, !!, !!!"
+    },
+    {
+      "fieldname": "badge_color",
+      "fieldtype": "Data",
+      "label": "Badge Color"
+    },
+    {
+      "default": "10",
+      "fieldname": "z_index",
+      "fieldtype": "Int",
+      "label": "Z-Index",
+      "description": "Thứ tự hiển thị — cao hơn = nổi hơn"
+    },
+    {
+      "default": "0",
+      "fieldname": "blink",
+      "fieldtype": "Check",
+      "label": "Blink",
+      "description": "Nhấp nháy cảnh báo trên bản đồ"
+    },
+    {
+      "default": "1",
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "label": "Is Active"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-06 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Drainage Condition Style",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "read": 1,
+      "role": "All"
+    }
+  ],
+  "sort_field": "z_index",
+  "sort_order": "ASC",
+  "track_changes": 0
+}

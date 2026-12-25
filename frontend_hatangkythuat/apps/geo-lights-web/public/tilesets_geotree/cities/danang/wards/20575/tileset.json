@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.888481471402171,
+        0.27703201064531896,
+        1.8892974302807704,
+        0.27819204373265694,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20575",
+      "ten_xa": "An Thắng",
+      "sap_nhap": "Điện An, Điện Thắng Nam, Điện Thắng Trung",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 61,
+      "dtich_km2": 19.64,
+      "dan_so": 34176,
+      "matdo_km2": 1740.12,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

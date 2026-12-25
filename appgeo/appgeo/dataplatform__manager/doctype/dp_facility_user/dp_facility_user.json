@@ -1,0 +1,82 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-06-16 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "user",
+    "facility",
+    "sector_key",
+    "can_edit",
+    "is_leader",
+    "editable_sub_table_keys"
+  ],
+  "fields": [
+    {
+      "fieldname": "user",
+      "fieldtype": "Link",
+      "label": "Người dùng",
+      "options": "User",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Cơ sở",
+      "options": "DP Facility",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "sector_key",
+      "fieldtype": "Data",
+      "label": "Mã lĩnh vực",
+      "reqd": 1,
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "can_edit",
+      "fieldtype": "Check",
+      "label": "Được sửa",
+      "default": "0",
+      "in_list_view": 1,
+      "description": "Cho phép chỉnh sửa dữ liệu cơ sở này"
+    },
+    {
+      "fieldname": "is_leader",
+      "fieldtype": "Check",
+      "label": "Lãnh đạo cơ sở",
+      "default": "0",
+      "in_list_view": 1,
+      "description": "Đánh dấu lãnh đạo cơ sở (mỗi cơ sở tối đa một người)"
+    },
+    {
+      "fieldname": "editable_sub_table_keys",
+      "fieldtype": "JSON",
+      "label": "Bảng con được sửa",
+      "description": "Danh sách key bảng con (cấp 1) user được phép nhập/sửa — nhiệm vụ giao từ lãnh đạo cơ sở"
+    }
+  ],
+  "links": [],
+  "modified": "2026-06-16 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Facility User",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1, "delete": 1, "email": 1, "export": 1, "print": 1,
+      "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 0
+}

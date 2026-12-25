@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8850682880636782,
+        0.2729667897515732,
+        1.887886488660166,
+        0.2751498824865531,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20656",
+      "ten_xa": "Nông Sơn",
+      "sap_nhap": "Trung Phước, Quế Lộc",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 53,
+      "dtich_km2": 112.53,
+      "dan_so": 21018,
+      "matdo_km2": 186.78,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

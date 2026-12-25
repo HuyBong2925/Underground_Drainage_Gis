@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8746230684491452,
+        0.2717524071113285,
+        1.8783341096777828,
+        0.27537881732453656,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20707",
+      "ten_xa": "Nam Giang",
+      "sap_nhap": "Zuôih, Chà Vàl",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 76,
+      "dtich_km2": 262.94,
+      "dan_so": 4979,
+      "matdo_km2": 18.94,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

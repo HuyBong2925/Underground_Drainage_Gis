@@ -1,0 +1,207 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "incident_code",
+    "incident_datetime",
+    "incident_source",
+    "reporter_name",
+    "reporter_phone",
+    "incident_type",
+    "incident_level",
+    "affected_subzone",
+    "affected_catchment",
+    "infrastructure_type",
+    "incident_details",
+    "flooding_confirmed",
+    "flooding_depth_cm",
+    "flooding_area_m2",
+    "description",
+    "location_description",
+    "assigned_unit",
+    "status",
+    "related_work_order",
+    "related_flood_event",
+    "resolved_datetime",
+    "resolution_note",
+    "incident_actions",
+    "asset_list"
+  ],
+  "fields": [
+    {
+      "fieldname": "incident_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Incident Code",
+      "read_only": 1,
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "incident_datetime",
+      "fieldtype": "Datetime",
+      "label": "Incident Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "incident_source",
+      "fieldtype": "Link",
+      "label": "Incident Source",
+      "options": "Drain Incident Source"
+    },
+    {
+      "fieldname": "reporter_name",
+      "fieldtype": "Data",
+      "label": "Reporter Name"
+    },
+    {
+      "fieldname": "reporter_phone",
+      "fieldtype": "Data",
+      "label": "Reporter Phone"
+    },
+    {
+      "fieldname": "incident_type",
+      "fieldtype": "Link",
+      "label": "Incident Type",
+      "options": "Drain Incident Type"
+    },
+    {
+      "fieldname": "incident_level",
+      "fieldtype": "Link",
+      "label": "Incident Level",
+      "options": "Drain Incident Level"
+    },
+    {
+      "fieldname": "affected_subzone",
+      "fieldtype": "Link",
+      "label": "Affected Subzone",
+      "options": "Drainage Subzone"
+    },
+    {
+      "fieldname": "affected_catchment",
+      "fieldtype": "Link",
+      "label": "Affected Catchment",
+      "options": "Catchment Zone"
+    },
+    {
+      "fieldname": "infrastructure_type",
+      "fieldtype": "Link",
+      "label": "Infrastructure Type",
+      "options": "Infrastructure Type",
+      "default": "DRAINAGE",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "incident_details",
+      "fieldtype": "JSON",
+      "label": "Incident Details"
+    },
+    {
+      "fieldname": "flooding_confirmed",
+      "fieldtype": "Check",
+      "label": "Flooding Confirmed"
+    },
+    {
+      "fieldname": "flooding_depth_cm",
+      "fieldtype": "Float",
+      "label": "Flooding Depth (cm)"
+    },
+    {
+      "fieldname": "flooding_area_m2",
+      "fieldtype": "Float",
+      "label": "Flooding Area (m²)"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "location_description",
+      "fieldtype": "Small Text",
+      "label": "Location Description"
+    },
+    {
+      "fieldname": "assigned_unit",
+      "fieldtype": "Link",
+      "label": "Assigned Unit",
+      "options": "Unit"
+    },
+    {
+      "default": "New",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Status",
+      "options": "New\nAssigned\nIn Progress\nResolved\nClosed\nCancelled"
+    },
+    {
+      "fieldname": "related_work_order",
+      "fieldtype": "Link",
+      "label": "Related Work Order",
+      "options": "Underground Work Order"
+    },
+    {
+      "fieldname": "related_flood_event",
+      "fieldtype": "Link",
+      "label": "Related Flood Event",
+      "options": "Flood Event"
+    },
+    {
+      "fieldname": "resolved_datetime",
+      "fieldtype": "Datetime",
+      "label": "Resolved Datetime"
+    },
+    {
+      "fieldname": "resolution_note",
+      "fieldtype": "Text",
+      "label": "Resolution Note"
+    },
+    {
+      "fieldname": "incident_actions",
+      "fieldtype": "Table",
+      "label": "Incident Actions",
+      "options": "Underground Incident Action"
+    },
+    {
+      "fieldname": "asset_list",
+      "fieldtype": "Table",
+      "label": "Asset List",
+      "options": "Underground Incident Asset"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Underground Incident",
+  "owner": "Administrator",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "incident_code"
+}

@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8931853082692203,
+        0.27165800225208836,
+        1.8946723113386277,
+        0.2730704623091418,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20356",
+      "ten_xa": "Quảng Phú",
+      "sap_nhap": "An Phú, Tam Thanh, Tam Phú ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 24,
+      "dtich_km2": 36.21,
+      "dan_so": 29401,
+      "matdo_km2": 811.96,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

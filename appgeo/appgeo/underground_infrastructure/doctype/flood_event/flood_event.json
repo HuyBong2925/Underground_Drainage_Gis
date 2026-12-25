@@ -1,0 +1,155 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "event_code",
+    "event_name",
+    "start_datetime",
+    "end_datetime",
+    "duration_hours",
+    "triggering_rainfall_mm",
+    "rainfall_duration_h",
+    "catchment_zone",
+    "max_flooding_depth_cm",
+    "flooding_area_ha",
+    "flood_description",
+    "pump_deployed",
+    "pump_stations_activated",
+    "affected_assets",
+    "status",
+    "damage_assessment",
+    "response_notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "event_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Event Code",
+      "read_only": 1,
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "event_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Event Name"
+    },
+    {
+      "fieldname": "start_datetime",
+      "fieldtype": "Datetime",
+      "label": "Start Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "end_datetime",
+      "fieldtype": "Datetime",
+      "label": "End Datetime"
+    },
+    {
+      "fieldname": "duration_hours",
+      "fieldtype": "Float",
+      "label": "Duration (hours)",
+      "read_only": 1
+    },
+    {
+      "fieldname": "triggering_rainfall_mm",
+      "fieldtype": "Float",
+      "label": "Triggering Rainfall (mm)"
+    },
+    {
+      "fieldname": "rainfall_duration_h",
+      "fieldtype": "Float",
+      "label": "Rainfall Duration (h)"
+    },
+    {
+      "fieldname": "catchment_zone",
+      "fieldtype": "Link",
+      "label": "Catchment Zone",
+      "options": "Catchment Zone"
+    },
+    {
+      "fieldname": "max_flooding_depth_cm",
+      "fieldtype": "Float",
+      "label": "Max Flooding Depth (cm)"
+    },
+    {
+      "fieldname": "flooding_area_ha",
+      "fieldtype": "Float",
+      "label": "Flooding Area (ha)"
+    },
+    {
+      "fieldname": "flood_description",
+      "fieldtype": "Text",
+      "label": "Flood Description"
+    },
+    {
+      "fieldname": "pump_deployed",
+      "fieldtype": "Check",
+      "label": "Pump Deployed"
+    },
+    {
+      "fieldname": "pump_stations_activated",
+      "fieldtype": "Small Text",
+      "label": "Pump Stations Activated"
+    },
+    {
+      "fieldname": "affected_assets",
+      "fieldtype": "Table",
+      "label": "Affected Assets",
+      "options": "Flood Event Asset"
+    },
+    {
+      "default": "Active",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Status",
+      "options": "Active\nReceding\nResolved\nClosed"
+    },
+    {
+      "fieldname": "damage_assessment",
+      "fieldtype": "Text",
+      "label": "Damage Assessment"
+    },
+    {
+      "fieldname": "response_notes",
+      "fieldtype": "Text",
+      "label": "Response Notes"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Flood Event",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "event_code"
+}

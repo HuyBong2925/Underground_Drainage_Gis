@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-03 02:22:13.675169",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "inspection_code",
+  "status",
+  "tree_mappings",
+  "inspection_date",
+  "inspection_type",
+  "inspection_unit",
+  "inspector_name",
+  "root_status",
+  "trunk_status",
+  "branch_status",
+  "leaf_status",
+  "leaning_status",
+  "pest_status",
+  "safety_level",
+  "recommended_action",
+  "images_section",
+  "inspection_images",
+  "description",
+  "generate_incident",
+  "generate_plan_recommendation",
+  "next_inspection_date"
+ ],
+ "fields": [
+  {
+   "default": "New",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "New\nPlanned\nAssigned\nResolved\nClosed"
+  },
+  {
+   "fieldname": "inspection_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Inspection Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tree_mappings",
+   "fieldtype": "Table",
+   "label": "Tree Mappings",
+   "options": "Green Tree Inspection Tree"
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Datetime",
+   "label": "Inspection Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "inspection_type",
+   "fieldtype": "Link",
+   "label": "Inspection Type",
+   "options": "Inspection Type"
+  },
+  {
+   "fieldname": "inspection_unit",
+   "fieldtype": "Link",
+   "label": "Inspection Unit",
+   "options": "Unit"
+  },
+  {
+   "fieldname": "inspector_name",
+   "fieldtype": "Link",
+   "label": "Inspector Name",
+   "options": "User"
+  },
+  {
+   "fieldname": "root_status",
+   "fieldtype": "Link",
+   "label": "Root Status",
+   "options": "Tree Part Condition"
+  },
+  {
+   "fieldname": "trunk_status",
+   "fieldtype": "Link",
+   "label": "Trunk Status",
+   "options": "Tree Part Condition"
+  },
+  {
+   "fieldname": "branch_status",
+   "fieldtype": "Link",
+   "label": "Branch Status",
+   "options": "Tree Part Condition"
+  },
+  {
+   "fieldname": "leaf_status",
+   "fieldtype": "Link",
+   "label": "Leaf Status",
+   "options": "Tree Part Condition"
+  },
+  {
+   "fieldname": "leaning_status",
+   "fieldtype": "Link",
+   "label": "Leaning Status",
+   "options": "Leaning Status"
+  },
+  {
+   "fieldname": "pest_status",
+   "fieldtype": "Link",
+   "label": "Pest Status",
+   "options": "Pest Status"
+  },
+  {
+   "fieldname": "safety_level",
+   "fieldtype": "Link",
+   "label": "Safety Level",
+   "options": "Safety Level"
+  },
+  {
+   "fieldname": "recommended_action",
+   "fieldtype": "Link",
+   "label": "Recommended Action",
+   "options": "Work Action Type"
+  },
+  {
+   "fieldname": "images_section",
+   "fieldtype": "Section Break",
+   "label": "Images"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "default": "0",
+   "fieldname": "generate_incident",
+   "fieldtype": "Check",
+   "label": "Generate Incident"
+  },
+  {
+   "default": "0",
+   "fieldname": "generate_plan_recommendation",
+   "fieldtype": "Check",
+   "label": "Generate Plan Recommendation"
+  },
+  {
+   "fieldname": "next_inspection_date",
+   "fieldtype": "Date",
+   "label": "Next Inspection Date"
+  },
+  {
+   "fieldname": "inspection_images",
+   "fieldtype": "Table",
+   "label": "Hình ảnh kiểm tra",
+   "options": "Green Tree Inspection Image"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-20 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tree Management",
+ "name": "Green Tree Inspection",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

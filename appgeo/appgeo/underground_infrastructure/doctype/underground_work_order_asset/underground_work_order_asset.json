@@ -1,0 +1,81 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "planned_action",
+    "target_component",
+    "note",
+    "asset",
+    "work_status",
+    "source_incident",
+    "source_inspection"
+  ],
+  "fields": [
+    {
+      "fieldname": "planned_action",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Planned Action",
+      "options": "Drain Maintenance Action"
+    },
+    {
+      "fieldname": "target_component",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Target Component",
+      "options": "\nThân cống\nNắp hố ga\nKhung thu\nThành kênh\nMối nối\nVan cửa xả\nMáy bơm\nTuyến ống\nHố van\nTrụ cứu hỏa\nToàn bộ"
+    },
+    {
+      "fieldname": "note",
+      "fieldtype": "Small Text",
+      "label": "Note"
+    },
+    {
+      "fieldname": "asset",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Underground Asset",
+      "options": "Underground Asset"
+    },
+    {
+      "default": "Not Assigned",
+      "fieldname": "work_status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Work Status",
+      "options": "Not Assigned\nAssigned\nIn Progress\nCompleted\nAccepted"
+    },
+    {
+      "fieldname": "source_incident",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Source Incident",
+      "options": "Underground Incident"
+    },
+    {
+      "fieldname": "source_inspection",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Source Inspection",
+      "options": "Underground Inspection"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "istable": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Underground Work Order Asset",
+  "owner": "Administrator",
+  "permissions": [],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": []
+}

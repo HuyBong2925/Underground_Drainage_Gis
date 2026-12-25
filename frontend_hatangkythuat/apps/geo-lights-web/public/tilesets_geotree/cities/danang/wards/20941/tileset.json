@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8847559963006186,
+        0.2625438754448805,
+        1.8870368623802953,
+        0.26595459786912806,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20941",
+      "ten_xa": "Trà Tập",
+      "sap_nhap": "Trà Cang, Trà Tập",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 40,
+      "dtich_km2": 183.17,
+      "dan_so": 8384,
+      "matdo_km2": 45.77,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

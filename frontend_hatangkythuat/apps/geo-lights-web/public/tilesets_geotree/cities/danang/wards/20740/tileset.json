@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8807599253518381,
+        0.26549611732792144,
+        1.8823807777215804,
+        0.2693364001876697,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20740",
+      "ten_xa": "Phước Chánh",
+      "sap_nhap": "Phước Công, Phước Chánh",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 92,
+      "dtich_km2": 107.56,
+      "dan_so": 4466,
+      "matdo_km2": 41.52,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

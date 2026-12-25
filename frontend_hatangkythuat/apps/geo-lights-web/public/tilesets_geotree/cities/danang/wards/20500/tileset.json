@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8855306083292387,
+        0.2765079755374073,
+        1.8876177603152364,
+        0.2783459468660971,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20500",
+      "ten_xa": "Đại Lộc",
+      "sap_nhap": "Ái Nghĩa, Đại Hiệp, Đại Hòa, Đại An, Đại Nghĩa ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 69,
+      "dtich_km2": 73.97,
+      "dan_so": 61217,
+      "matdo_km2": 827.59,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

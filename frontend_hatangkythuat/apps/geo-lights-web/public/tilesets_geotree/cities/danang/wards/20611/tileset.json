@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8856513327536,
+        0.27456601749188325,
+        1.888295942902684,
+        0.2766770281287553,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20611",
+      "ten_xa": "Thu Bồn",
+      "sap_nhap": "Duy Châu, Duy Hoà, Duy Phú, Duy Tân",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 58,
+      "dtich_km2": 108.77,
+      "dan_so": 36909,
+      "matdo_km2": 339.33,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "incident_code",
+  "incident_date",
+  "incident_type",
+  "incident_source",
+  "reporter_name",
+  "reporter_phone",
+  "severity",
+  "area",
+  "description",
+  "assigned_unit",
+  "status",
+  "related_work_order",
+  "resolved_date",
+  "resolution",
+  "incident_lights"
+ ],
+ "fields": [
+  {
+   "fieldname": "incident_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã sự cố",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "incident_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ngày sự cố",
+   "reqd": 1
+  },
+  {
+   "fieldname": "incident_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Loại sự cố"
+  },
+  {
+   "fieldname": "incident_source",
+   "fieldtype": "Select",
+   "label": "Nguồn sự cố",
+   "options": "Field\nReport\nSensor\nCitizen\nPatrol"
+  },
+  {
+   "fieldname": "reporter_name",
+   "fieldtype": "Data",
+   "label": "Người báo cáo"
+  },
+  {
+   "fieldname": "reporter_phone",
+   "fieldtype": "Data",
+   "label": "Điện thoại"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mức độ",
+   "options": "Low\nMedium\nHigh\nCritical"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Khu vực",
+   "options": "Area"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Mô tả"
+  },
+  {
+   "fieldname": "assigned_unit",
+   "fieldtype": "Link",
+   "label": "Đơn vị xử lý",
+   "options": "Unit"
+  },
+  {
+   "default": "Mới tiếp nhận",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trạng thái",
+   "options": "Mới tiếp nhận\nĐã lên kế hoạch\nĐã phân công\nĐang xử lý\nĐã xử lý\nĐã đóng\nHủy"
+  },
+  {
+   "fieldname": "related_work_order",
+   "fieldtype": "Link",
+   "label": "Phiếu công việc liên quan",
+   "options": "Streetlight Work Order"
+  },
+  {
+   "fieldname": "resolved_date",
+   "fieldtype": "Date",
+   "label": "Ngày giải quyết"
+  },
+  {
+   "fieldname": "resolution",
+   "fieldtype": "Text",
+   "label": "Cách giải quyết"
+  },
+  {
+   "fieldname": "incident_lights",
+   "fieldtype": "Table",
+   "label": "Đèn liên quan",
+   "options": "Streetlight Incident Light"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Incident",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

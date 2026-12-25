@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8814825614753337,
+        0.27464228838019533,
+        1.8844504066018866,
+        0.27815998203429737,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20506",
+      "ten_xa": "Thượng Đức",
+      "sap_nhap": "Đại Lãnh, Đại Hưng, Đại Sơn",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 71,
+      "dtich_km2": 216.37,
+      "dan_so": 22520,
+      "matdo_km2": 104.08,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

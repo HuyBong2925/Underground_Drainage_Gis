@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.890718529717622,
+        0.274232083646099,
+        1.8929257952627416,
+        0.27631918327221955,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20794",
+      "ten_xa": "Thăng An",
+      "sap_nhap": "Bình Triều, Bình Giang, Bình Đào, Bình Minh, Bình Dương ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 45,
+      "dtich_km2": 80.98,
+      "dan_so": 51988,
+      "matdo_km2": 641.99,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

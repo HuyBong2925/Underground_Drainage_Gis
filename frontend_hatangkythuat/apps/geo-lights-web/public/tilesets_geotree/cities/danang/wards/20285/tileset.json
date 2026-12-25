@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8887405480763366,
+        0.27848477035480146,
+        1.8899616502342025,
+        0.28024245653789986,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20285",
+      "ten_xa": "Ngũ Hành Sơn",
+      "sap_nhap": "Mỹ An, Khuê Mỹ, Hòa Hải, Hòa Quý ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 7,
+      "dtich_km2": 40.19,
+      "dan_so": 115944,
+      "matdo_km2": 2884.9,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

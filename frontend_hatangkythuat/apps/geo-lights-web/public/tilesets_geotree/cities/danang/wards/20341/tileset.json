@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8929262315950546,
+        0.27124116526683434,
+        1.8937203040448347,
+        0.2718111548939501,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20341",
+      "ten_xa": "Tam Kỳ",
+      "sap_nhap": "An Mỹ, An Xuân, Trường Xuân",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 23,
+      "dtich_km2": 8.36,
+      "dan_so": 44075,
+      "matdo_km2": 5272.13,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

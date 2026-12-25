@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8873069695353337,
+        0.2742712488345141,
+        1.889748388452901,
+        0.2766200954885551,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20623",
+      "ten_xa": "Duy Xuyên",
+      "sap_nhap": "Duy Trung, Duy Sơn, Duy Trinh ",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 57,
+      "dtich_km2": 125.78,
+      "dan_so": 32243,
+      "matdo_km2": 256.34,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

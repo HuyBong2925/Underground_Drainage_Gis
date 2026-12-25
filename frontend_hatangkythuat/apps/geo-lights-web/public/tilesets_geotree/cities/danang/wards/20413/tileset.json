@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8906900983041075,
+        0.27678586686090967,
+        1.8917896382795714,
+        0.27756280017743473,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20413",
+      "ten_xa": "Hội An Đông",
+      "sap_nhap": "Cẩm Châu, Cửa Đại, Cẩm Thanh ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 66,
+      "dtich_km2": 18.22,
+      "dan_so": 31109,
+      "matdo_km2": 1707.41,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

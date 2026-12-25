@@ -1,0 +1,129 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "field:species_code",
+  "creation": "2026-04-03 02:22:13.673819",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "species_code",
+    "species_name",
+    "scientific_name",
+    "growth_characteristics",
+    "tree_group",
+    "average_height",
+    "average_canopy_diameter",
+    "root_characteristics",
+    "default_model_3d_url",
+    "risk_notes",
+    "is_active",
+    "default_3d_properties",
+    "default_2d"
+  ],
+  "fields": [
+    {
+      "fieldname": "species_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Species Code",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "species_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Species Name",
+      "reqd": 1
+    },
+    {
+      "fieldname": "scientific_name",
+      "fieldtype": "Data",
+      "label": "Scientific Name"
+    },
+    {
+      "fieldname": "growth_characteristics",
+      "fieldtype": "Small Text",
+      "label": "Growth Characteristics"
+    },
+    {
+      "fieldname": "tree_group",
+      "fieldtype": "Link",
+      "label": "Tree Group",
+      "options": "Tree Group"
+    },
+    {
+      "fieldname": "average_height",
+      "fieldtype": "Float",
+      "label": "Average Height"
+    },
+    {
+      "fieldname": "average_canopy_diameter",
+      "fieldtype": "Float",
+      "label": "Average Canopy Diameter"
+    },
+    {
+      "fieldname": "root_characteristics",
+      "fieldtype": "Small Text",
+      "label": "Root Characteristics"
+    },
+    {
+      "default": "https://s3.dthub.cloud/appgis/models/urban-admin-web/coconut_tree.glb",
+      "fieldname": "default_model_3d_url",
+      "fieldtype": "Data",
+      "label": "Default Model 3D URL"
+    },
+    {
+      "fieldname": "risk_notes",
+      "fieldtype": "Small Text",
+      "label": "Risk Notes"
+    },
+    {
+      "default": "1",
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active"
+    },
+    {
+      "default": "{\"scale\": 1.0, \"bearing\": 0.0, \"elevation\": 0.0}",
+      "fieldname": "default_3d_properties",
+      "fieldtype": "JSON",
+      "label": "Default 3D Properties"
+    },
+    {
+      "default": "https://gismap.dthub.cloud/dataapp/image/a081b060-ceeb-47d3-afda-70e3a4b481d9.png",
+      "fieldname": "default_2d",
+      "fieldtype": "Data",
+      "label": "Default 2D"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-04-20 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Tree Management",
+  "name": "Green Tree Species",
+  "naming_rule": "By fieldname",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "species_name"
+}

@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8790120304658435,
+        0.2657967502915784,
+        1.8813830428013842,
+        0.2707094332569219,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20734",
+      "ten_xa": "Phước Năng",
+      "sap_nhap": "Phước Đức, Phước Mỹ, Phước Năng",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 91,
+      "dtich_km2": 257.1,
+      "dan_so": 8452,
+      "matdo_km2": 32.87,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

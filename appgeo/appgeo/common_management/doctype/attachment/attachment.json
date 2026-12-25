@@ -1,0 +1,218 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-04-03 02:22:13.676929",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "attachment_code",
+    "attachment_name",
+    "attachment_group",
+    "file_type_group",
+    "app_name",
+    "tags",
+    "source_doctype",
+    "source_name",
+    "file_name",
+    "file_extension",
+    "mime_type",
+    "file_size",
+    "s3_bucket",
+    "s3_object_key",
+    "file_url",
+    "thumbnail_url",
+    "preview_url",
+    "is_public",
+    "is_primary",
+    "sort_order",
+    "description",
+    "uploaded_by",
+    "uploaded_unit_id",
+    "uploaded_at",
+    "capture_datetime",
+    "is_active",
+    "note"
+  ],
+  "fields": [
+    {
+      "fieldname": "attachment_code",
+      "fieldtype": "Data",
+      "label": "Attachment Code",
+      "in_list_view": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "attachment_name",
+      "fieldtype": "Data",
+      "label": "Attachment Name",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "attachment_group",
+      "fieldtype": "Link",
+      "label": "Attachment Group",
+      "options": "Attachment Group"
+    },
+    {
+      "fieldname": "file_type_group",
+      "fieldtype": "Select",
+      "label": "File Type Group",
+      "options": "image\ndocument\nmodel_3d\nicon",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "app_name",
+      "fieldtype": "Data",
+      "label": "App Name",
+      "description": "T\u00ean app s\u1edf h\u1eefu file n\u00e0y (v\u00ed d\u1ee5: appgeo, nhadan)",
+      "in_list_view": 0
+    },
+    {
+      "fieldname": "tags",
+      "fieldtype": "Small Text",
+      "label": "Tags",
+      "description": "Comma-separated tags \u0111\u1ec3 t\u00ecm ki\u1ebfm"
+    },
+    {
+      "fieldname": "source_doctype",
+      "fieldtype": "Data",
+      "label": "Source DocType",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "source_name",
+      "fieldtype": "Dynamic Link",
+      "label": "Source Name",
+      "options": "source_doctype",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "file_name",
+      "fieldtype": "Data",
+      "label": "File Name"
+    },
+    {
+      "fieldname": "file_extension",
+      "fieldtype": "Data",
+      "label": "File Extension"
+    },
+    {
+      "fieldname": "mime_type",
+      "fieldtype": "Data",
+      "label": "MIME Type"
+    },
+    {
+      "fieldname": "file_size",
+      "fieldtype": "Int",
+      "label": "File Size"
+    },
+    {
+      "fieldname": "s3_bucket",
+      "fieldtype": "Data",
+      "label": "S3 Bucket"
+    },
+    {
+      "fieldname": "s3_object_key",
+      "fieldtype": "Data",
+      "label": "S3 Object Key"
+    },
+    {
+      "fieldname": "file_url",
+      "fieldtype": "Data",
+      "label": "File URL"
+    },
+    {
+      "fieldname": "thumbnail_url",
+      "fieldtype": "Data",
+      "label": "Thumbnail URL"
+    },
+    {
+      "fieldname": "preview_url",
+      "fieldtype": "Data",
+      "label": "Preview URL"
+    },
+    {
+      "fieldname": "is_public",
+      "fieldtype": "Check",
+      "label": "Is Public",
+      "default": "0"
+    },
+    {
+      "fieldname": "is_primary",
+      "fieldtype": "Check",
+      "label": "Is Primary",
+      "default": "0"
+    },
+    {
+      "fieldname": "sort_order",
+      "fieldtype": "Int",
+      "label": "Sort Order"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "uploaded_by",
+      "fieldtype": "Data",
+      "label": "Uploaded By"
+    },
+    {
+      "fieldname": "uploaded_unit_id",
+      "fieldtype": "Data",
+      "label": "Uploaded Unit ID"
+    },
+    {
+      "fieldname": "uploaded_at",
+      "fieldtype": "Datetime",
+      "label": "Uploaded At"
+    },
+    {
+      "fieldname": "capture_datetime",
+      "fieldtype": "Datetime",
+      "label": "Capture Datetime"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": "1"
+    },
+    {
+      "fieldname": "note",
+      "fieldtype": "Small Text",
+      "label": "Note"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-04-03 02:22:13.676933",
+  "modified_by": "Administrator",
+  "module": "Common Management",
+  "name": "Attachment",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "autoname": "format:ATT-{YYYY}-{#####}",
+  "title_field": "attachment_name"
+}

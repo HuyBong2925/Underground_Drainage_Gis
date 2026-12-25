@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8760583574128153,
+        0.2685334265587051,
+        1.8798420043383364,
+        0.27251495891481675,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20716",
+      "ten_xa": "Đắc Pring",
+      "sap_nhap": "Đắc Pre, Đắc Pring",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 77,
+      "dtich_km2": 412.49,
+      "dan_so": 3060,
+      "matdo_km2": 7.42,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

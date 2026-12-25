@@ -1,0 +1,36 @@
+{
+  "name": "@geo/theme",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "keycloak-js": "^26.1.0",
+    "react-perfect-scrollbar": "^1.5.8",
+    "react-use": "^17.6.0",
+    "server-only": "*",
+    "tailwindcss": "^3.4.19"
+  },
+  "peerDependencies": {
+    "@emotion/cache": "^11.0.0",
+    "@emotion/react": "^11.0.0",
+    "@emotion/styled": "^11.0.0",
+    "@mui/lab": "*",
+    "@mui/material": "^5.0.0",
+    "@mui/material-nextjs": "^5.0.0",
+    "@mui/utils": "^5.0.0",
+    "next": ">=14.0.0",
+    "next-auth": ">=4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "next-auth": "^4.24.11",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.888533586933636,
+        0.26386372833182387,
+        1.8903385889927553,
+        0.26668173694209446,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20929",
+      "ten_xa": "Trà Giáp",
+      "sap_nhap": "Trà Ka, Trà Giáp",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 35,
+      "dtich_km2": 121.55,
+      "dan_so": 5939,
+      "matdo_km2": 48.86,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

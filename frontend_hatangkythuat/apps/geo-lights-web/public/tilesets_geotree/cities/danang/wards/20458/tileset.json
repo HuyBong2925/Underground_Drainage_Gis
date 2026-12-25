@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8756037165959634,
+        0.277097268506051,
+        1.8789600371074255,
+        0.28037065097145863,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20458",
+      "ten_xa": "Avương",
+      "sap_nhap": "Bhalêê,  Avương",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 84,
+      "dtich_km2": 225.3,
+      "dan_so": 5463,
+      "matdo_km2": 24.25,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,170 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:light_code",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "light_code",
+  "light_name",
+  "streetlight_type",
+  "area",
+  "route",
+  "location_type",
+  "location_description",
+  "management_unit",
+  "light_status",
+  "priority_level",
+  "power_source",
+  "control_mode",
+  "wattage",
+  "pole_height",
+  "installation_date",
+  "warranty_expiry",
+  "last_inspection_date",
+  "latest_safety_level"
+ ],
+ "fields": [
+  {
+   "fieldname": "light_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã đèn",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "light_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tên đèn",
+   "reqd": 1
+  },
+  {
+   "fieldname": "streetlight_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Loại đèn",
+   "options": "Streetlight Type"
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Khu vực",
+   "options": "Area"
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Link",
+   "label": "Tuyến đường",
+   "options": "Route"
+  },
+  {
+   "fieldname": "location_type",
+   "fieldtype": "Select",
+   "label": "Loại vị trí",
+   "options": "Roadside\nMedian\nPark\nIntersection\nOther"
+  },
+  {
+   "fieldname": "location_description",
+   "fieldtype": "Small Text",
+   "label": "Mô tả vị trí"
+  },
+  {
+   "fieldname": "management_unit",
+   "fieldtype": "Link",
+   "label": "Đơn vị quản lý",
+   "options": "Unit"
+  },
+  {
+   "default": "Active",
+   "fieldname": "light_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Trạng thái",
+   "options": "Active\nInactive\nFaulty\nUnder Maintenance\nDecommissioned\nReplaced"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority_level",
+   "fieldtype": "Select",
+   "label": "Mức ưu tiên",
+   "options": "Low\nMedium\nHigh\nVery High"
+  },
+  {
+   "fieldname": "power_source",
+   "fieldtype": "Select",
+   "label": "Nguồn điện",
+   "options": "Grid\nSolar\nHybrid\nGenerator"
+  },
+  {
+   "fieldname": "control_mode",
+   "fieldtype": "Select",
+   "label": "Chế độ điều khiển",
+   "options": "Manual\nTimer\nSensor\nSmart"
+  },
+  {
+   "fieldname": "wattage",
+   "fieldtype": "Float",
+   "label": "Công suất (W)"
+  },
+  {
+   "fieldname": "pole_height",
+   "fieldtype": "Float",
+   "label": "Chiều cao cột (m)"
+  },
+  {
+   "fieldname": "installation_date",
+   "fieldtype": "Date",
+   "label": "Ngày lắp đặt"
+  },
+  {
+   "fieldname": "warranty_expiry",
+   "fieldtype": "Date",
+   "label": "Hết bảo hành"
+  },
+  {
+   "fieldname": "last_inspection_date",
+   "fieldtype": "Date",
+   "label": "Ngày KT cuối",
+   "read_only": 1
+  },
+  {
+   "fieldname": "latest_safety_level",
+   "fieldtype": "Select",
+   "label": "Mức an toàn mới nhất",
+   "options": "Good\nNeeds Attention\nFaulty\nCritical",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Asset",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "light_name",
+ "track_changes": 1
+}

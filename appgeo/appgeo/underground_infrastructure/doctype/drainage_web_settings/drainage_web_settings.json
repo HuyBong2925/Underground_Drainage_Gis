@@ -1,0 +1,120 @@
+{
+  "actions": [],
+  "creation": "2026-06-27 00:00:00.000000",
+  "description": "Cấu hình chung cho web Quản lý hạ tầng thoát nước",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "general_section",
+    "system_name",
+    "site_subtitle",
+    "site_title",
+    "logo",
+    "ward_name",
+    "main_tagline",
+    "system_description",
+    "map_section",
+    "default_map_lat",
+    "default_map_lng",
+    "default_map_zoom"
+  ],
+  "fields": [
+    {
+      "fieldname": "general_section",
+      "fieldtype": "Section Break",
+      "label": "Cài đặt chung"
+    },
+    {
+      "default": "Quản lý hạ tầng thoát nước",
+      "fieldname": "system_name",
+      "fieldtype": "Data",
+      "label": "Tên hệ thống",
+      "reqd": 1
+    },
+    {
+      "default": "Quản lý hạ tầng ngầm",
+      "description": "Dòng chữ nhỏ hiển thị dưới tên hệ thống ở logo/header",
+      "fieldname": "site_subtitle",
+      "fieldtype": "Data",
+      "label": "Chữ nhỏ dưới tên hệ thống"
+    },
+    {
+      "fieldname": "site_title",
+      "fieldtype": "Data",
+      "label": "Tiêu đề trang (browser title)"
+    },
+    {
+      "fieldname": "logo",
+      "fieldtype": "Attach Image",
+      "label": "Logo"
+    },
+    {
+      "fieldname": "ward_name",
+      "fieldtype": "Data",
+      "label": "Tên xã/phường"
+    },
+    {
+      "default": "Quản lý toàn diện hệ thống thoát nước đô thị",
+      "description": "Câu tagline lớn ở trang đăng nhập",
+      "fieldname": "main_tagline",
+      "fieldtype": "Data",
+      "label": "Tagline trang đăng nhập"
+    },
+    {
+      "default": "Hệ thống quản lý thoát nước & công trình thủy lợi",
+      "description": "Mô tả ngắn về hệ thống, hiển thị ở trang đăng nhập",
+      "fieldname": "system_description",
+      "fieldtype": "Small Text",
+      "label": "Mô tả hệ thống"
+    },
+    {
+      "fieldname": "map_section",
+      "fieldtype": "Section Break",
+      "label": "Bản đồ"
+    },
+    {
+      "description": "Vĩ độ tâm bản đồ khi mở bản đồ và chưa chọn vật thể nào",
+      "fieldname": "default_map_lat",
+      "fieldtype": "Float",
+      "label": "Vĩ độ mặc định (lat)",
+      "precision": "6"
+    },
+    {
+      "description": "Kinh độ tâm bản đồ khi mở bản đồ và chưa chọn vật thể nào",
+      "fieldname": "default_map_lng",
+      "fieldtype": "Float",
+      "label": "Kinh độ mặc định (lng)",
+      "precision": "6"
+    },
+    {
+      "default": "14",
+      "fieldname": "default_map_zoom",
+      "fieldtype": "Int",
+      "label": "Mức zoom mặc định"
+    }
+  ],
+  "issingle": 1,
+  "links": [],
+  "modified": "2026-06-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Drainage Web Settings",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "read": 1,
+      "role": "System Manager",
+      "write": 1
+    },
+    {
+      "read": 1,
+      "role": "Drainage Admin"
+    }
+  ],
+  "row_format": "Dynamic",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": []
+}

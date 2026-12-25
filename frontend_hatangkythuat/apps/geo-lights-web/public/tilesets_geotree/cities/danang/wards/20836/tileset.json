@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8920871820104512,
+        0.2727947875537899,
+        1.893933530919551,
+        0.27469412465897963,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20836",
+      "ten_xa": "Thăng Trường",
+      "sap_nhap": "Bình Nam, Bình Hải, Bình Sa",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 46,
+      "dtich_km2": 63.79,
+      "dan_so": 24803,
+      "matdo_km2": 388.82,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

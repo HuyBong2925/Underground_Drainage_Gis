@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:work_log_code",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "work_log_code",
+  "work_order",
+  "log_date",
+  "executor_name",
+  "work_result",
+  "progress_percent",
+  "issue_found",
+  "before_images",
+  "after_images"
+ ],
+ "fields": [
+  {
+   "fieldname": "work_log_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mã nhật ký",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Phiếu công việc",
+   "options": "Streetlight Work Order",
+   "reqd": 1
+  },
+  {
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ngày ghi nhật ký",
+   "reqd": 1
+  },
+  {
+   "fieldname": "executor_name",
+   "fieldtype": "Data",
+   "label": "Người thực hiện"
+  },
+  {
+   "fieldname": "work_result",
+   "fieldtype": "Small Text",
+   "label": "Kết quả công việc"
+  },
+  {
+   "fieldname": "progress_percent",
+   "fieldtype": "Percent",
+   "label": "Tiến độ (%)"
+  },
+  {
+   "fieldname": "issue_found",
+   "fieldtype": "Small Text",
+   "label": "Vấn đề phát sinh"
+  },
+  {
+   "fieldname": "before_images",
+   "fieldtype": "Table",
+   "label": "Ảnh trước",
+   "options": "Streetlight Work Log Image"
+  },
+  {
+   "fieldname": "after_images",
+   "fieldtype": "Table",
+   "label": "Ảnh sau",
+   "options": "Streetlight Work Log After Image"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Work Log",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

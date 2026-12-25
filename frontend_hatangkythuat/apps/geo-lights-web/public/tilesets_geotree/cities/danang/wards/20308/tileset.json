@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.884220983071713,
+        0.2791297393265831,
+        1.8879339441625282,
+        0.28112437140893226,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20308",
+      "ten_xa": "Bà Nà",
+      "sap_nhap": "Hòa Ninh, Hòa Nhơn",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 15,
+      "dtich_km2": 136.41,
+      "dan_so": 25267,
+      "matdo_km2": 185.23,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

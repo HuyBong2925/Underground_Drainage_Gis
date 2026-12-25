@@ -1,0 +1,2855 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 20000,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8711769158410814,
+        0.2609496917061085,
+        1.968335817374641,
+        0.29882000289551414,
+        0,
+        1500
+      ]
+    },
+    "geometricError": 10000,
+    "refine": "ADD",
+    "extras": {
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng",
+      "sap_nhap": "Đà Nẵng, Quảng Nam",
+      "quy_mo": "94 đơn vị (23 phường, 70 xã và 1 đặc khu Hoàng Sa)",
+      "tru_so": "Số 24 Trần Phú, Hải Châu, Đà Nẵng",
+      "loai": "Thành phố",
+      "cap": 1,
+      "stt": 21,
+      "dtich_km2": 11913.08,
+      "dan_so": 3122915,
+      "matdo_km2": 262.14
+    },
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.888907593539045,
+            0.28014384543516213,
+            1.8892822110096938,
+            0.2808048190761848,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20275",
+          "ten_xa": "An Hải",
+          "sap_nhap": "Phước Mỹ (quận Sơn Trà), An Hải Bắc, An Hải Nam (phường An Hải Đông, phường An Hải Tây)",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 5,
+          "dtich_km2": 7.37,
+          "dan_so": 82635,
+          "matdo_km2": 11212.35,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20275/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8877466877870812,
+            0.27950100576506753,
+            1.8884251496272093,
+            0.28039129821650915,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20305",
+          "ten_xa": "An Khê",
+          "sap_nhap": "Hòa An, Hòa Phát, An Khê",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 4,
+          "dtich_km2": 12.36,
+          "dan_so": 93625,
+          "matdo_km2": 7574.84,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20305/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.888481471402171,
+            0.27703201064531896,
+            1.8892974302807704,
+            0.27819204373265694,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20575",
+          "ten_xa": "An Thắng",
+          "sap_nhap": "Điện An, Điện Thắng Nam, Điện Thắng Trung",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 61,
+          "dtich_km2": 19.64,
+          "dan_so": 34176,
+          "matdo_km2": 1740.12,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20575/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8756037165959634,
+            0.277097268506051,
+            1.8789600371074255,
+            0.28037065097145863,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20458",
+          "ten_xa": "Avương",
+          "sap_nhap": "Bhalêê,  Avương",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 84,
+          "dtich_km2": 225.3,
+          "dan_so": 5463,
+          "matdo_km2": 24.25,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20458/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.884220983071713,
+            0.2791297393265831,
+            1.8879339441625282,
+            0.28112437140893226,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20308",
+          "ten_xa": "Bà Nà",
+          "sap_nhap": "Hòa Ninh, Hòa Nhơn",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 15,
+          "dtich_km2": 136.41,
+          "dan_so": 25267,
+          "matdo_km2": 185.23,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20308/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8926662473496783,
+            0.27139766894086037,
+            1.894104887345512,
+            0.2730110163948192,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20335",
+          "ten_xa": "Bàn Thạch",
+          "sap_nhap": "Tân Thạnh, Hòa Thuận, Tam Thăng ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 26,
+          "dtich_km2": 34.77,
+          "dan_so": 36800,
+          "matdo_km2": 1058.38,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20335/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8766618050016928,
+            0.2715144838276961,
+            1.8829561255095002,
+            0.27536525611624907,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20710",
+          "ten_xa": "Bến Giằng",
+          "sap_nhap": "Cà Dy, Tà Bhing, Tà Pơơ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 75,
+          "dtich_km2": 535.96,
+          "dan_so": 8277,
+          "matdo_km2": 15.44,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20710/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8777692164120827,
+            0.2750182846609526,
+            1.8823291334290133,
+            0.27817000022420435,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20494",
+          "ten_xa": "Bến Hiên",
+          "sap_nhap": "Kà Dăng, Mà Cooih",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 83,
+          "dtich_km2": 255.85,
+          "dan_so": 4588,
+          "matdo_km2": 17.93,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20494/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8877032465419985,
+            0.2791376456680945,
+            1.8888208681285141,
+            0.27991484078400775,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20260",
+          "ten_xa": "Cẩm Lệ",
+          "sap_nhap": "Hòa Thọ Tây, Hòa Thọ Đông, Khuê Trung ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 11,
+          "dtich_km2": 14.05,
+          "dan_so": 78837,
+          "matdo_km2": 5611.17,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20260/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8913807425424136,
+            0.27085630271347644,
+            1.8932018714438228,
+            0.27242093802801204,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20364",
+          "ten_xa": "Chiên Đàn",
+          "sap_nhap": "Phú Thịnh, Tam Đàn, Tam Thái",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 28,
+          "dtich_km2": 48.63,
+          "dan_so": 32145,
+          "matdo_km2": 661.01,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20364/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8760583574128153,
+            0.2685334265587051,
+            1.8798420043383364,
+            0.27251495891481675,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20716",
+          "ten_xa": "Đắc Pring",
+          "sap_nhap": "Đắc Pre, Đắc Pring",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 77,
+          "dtich_km2": 412.49,
+          "dan_so": 3060,
+          "matdo_km2": 7.42,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20716/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8855306083292387,
+            0.2765079755374073,
+            1.8876177603152364,
+            0.2783459468660971,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20500",
+          "ten_xa": "Đại Lộc",
+          "sap_nhap": "Ái Nghĩa, Đại Hiệp, Đại Hòa, Đại An, Đại Nghĩa ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 69,
+          "dtich_km2": 73.97,
+          "dan_so": 61217,
+          "matdo_km2": 827.59,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20500/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.889072754046162,
+            0.2768118373601792,
+            1.890421998277708,
+            0.2775930816399568,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20551",
+          "ten_xa": "Điện Bàn",
+          "sap_nhap": "Điện Phương, Điện Minh, Vĩnh Điện",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 59,
+          "dtich_km2": 19.78,
+          "dan_so": 41270,
+          "matdo_km2": 2086.45,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20551/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8872811212091114,
+            0.2774221789996024,
+            1.889108847455092,
+            0.2786531422677409,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20557",
+          "ten_xa": "Điện Bàn Bắc",
+          "sap_nhap": "Điện Thắng Bắc, Điện Hòa, Điện Tiến ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 62,
+          "dtich_km2": 36.39,
+          "dan_so": 30780,
+          "matdo_km2": 845.84,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20557/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8888292282556307,
+            0.27726988156907295,
+            1.8907128573975525,
+            0.2787776191499933,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20579",
+          "ten_xa": "Điện Bàn Đông",
+          "sap_nhap": "Điện Nam Đông, Điện Nam Trung, Điện Dương, Điện Ngọc, Điện Nam Bắc ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 60,
+          "dtich_km2": 61.02,
+          "dan_so": 72273,
+          "matdo_km2": 1184.41,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20579/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8872149034172914,
+            0.2766324175130748,
+            1.8889343145298931,
+            0.27800323401417565,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20569",
+          "ten_xa": "Điện Bàn Tây",
+          "sap_nhap": "Điện Hồng, Điện Thọ, Điện Phước",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 63,
+          "dtich_km2": 43.31,
+          "dan_so": 44473,
+          "matdo_km2": 1026.85,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20569/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8887537602187747,
+            0.27210150786831194,
+            1.8909120867316678,
+            0.27408811143610234,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20818",
+          "ten_xa": "Đồng Dương",
+          "sap_nhap": "Bình Lãnh, Bình Trị, Bình Định (xã Bình Định Bắc, xã Bình Định Nam)",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 49,
+          "dtich_km2": 76.49,
+          "dan_so": 24773,
+          "matdo_km2": 323.87,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20818/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8777562486157406,
+            0.27647528552051764,
+            1.880399532314594,
+            0.2795940841740765,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20467",
+          "ten_xa": "Đông Giang",
+          "sap_nhap": "Prao, Tà Lu, A Rooi, Zà Hung",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 82,
+          "dtich_km2": 169.43,
+          "dan_so": 8870,
+          "matdo_km2": 52.35,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20467/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8923164484609925,
+            0.26870062910104564,
+            1.8951296748691129,
+            0.27036364862551676,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20977",
+          "ten_xa": "Đức Phú",
+          "sap_nhap": "Tam Sơn, Tam Thạnh",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 20,
+          "dtich_km2": 108.97,
+          "dan_so": 9240,
+          "matdo_km2": 84.79,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20977/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8900191239264703,
+            0.2759346872380047,
+            1.8921554767440818,
+            0.27701392903426836,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20635",
+          "ten_xa": "Duy Nghĩa",
+          "sap_nhap": "Duy Thành, Duy Hải, Duy Nghĩa",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 55,
+          "dtich_km2": 35.36,
+          "dan_so": 32143,
+          "matdo_km2": 909.02,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20635/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8873069695353337,
+            0.2742712488345141,
+            1.889748388452901,
+            0.2766200954885551,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20623",
+          "ten_xa": "Duy Xuyên",
+          "sap_nhap": "Duy Trung, Duy Sơn, Duy Trinh ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 57,
+          "dtich_km2": 125.78,
+          "dan_so": 32243,
+          "matdo_km2": 256.34,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20623/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8875309127316573,
+            0.2762791105125937,
+            1.8895436962382268,
+            0.27718465714169793,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20587",
+          "ten_xa": "Gò Nổi",
+          "sap_nhap": "Điện Phong, Điện Trung, Điện Quang",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 64,
+          "dtich_km2": 36.2,
+          "dan_so": 29968,
+          "matdo_km2": 827.85,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20587/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.883153190635342,
+            0.2754877956830318,
+            1.8863977926213846,
+            0.27811188076011284,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20515",
+          "ten_xa": "Hà Nha",
+          "sap_nhap": "Đại Đồng, Đại Hồng, Đại Quang",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 70,
+          "dtich_km2": 132.69,
+          "dan_so": 38199,
+          "matdo_km2": 287.88,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20515/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8885381422429828,
+            0.2802281622913254,
+            1.888919234885156,
+            0.28093289133669624,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20242",
+          "ten_xa": "Hải Châu",
+          "sap_nhap": "Thanh Bình, Thuận Phước, Thạch Thang, Phước Ninh (quận Hải Châu), Hải Châu (phường Hải Châu I, phường Hải Châu II) ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 1,
+          "dtich_km2": 7.58,
+          "dan_so": 131427,
+          "matdo_km2": 17338.65,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20242/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8817570145002094,
+            0.2798364755005936,
+            1.888637400391634,
+            0.2831917907547663,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20194",
+          "ten_xa": "Hải Vân",
+          "sap_nhap": "Hòa Hiệp Bắc, Hòa Hiệp Nam, Hòa Bắc, Hòa Liên (1 phần)",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 9,
+          "dtich_km2": 406.09,
+          "dan_so": 48992,
+          "matdo_km2": 120.64,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20194/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8840522446396295,
+            0.27049437378649044,
+            1.8876577632616924,
+            0.2730255375341958,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20779",
+          "ten_xa": "Hiệp Đức",
+          "sap_nhap": "Tân Bình, Quế Tân, Quế Lưu",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 87,
+          "dtich_km2": 150.47,
+          "dan_so": 14931,
+          "matdo_km2": 99.23,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20779/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8882513148337103,
+            0.2796244878096459,
+            1.8890714450492223,
+            0.28038147201282043,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20257",
+          "ten_xa": "Hòa Cường",
+          "sap_nhap": "Bình Thuận, Hòa Thuận Tây, Hòa Cường Bắc, Hòa Cường Nam",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 2,
+          "dtich_km2": 15.72,
+          "dan_so": 119363,
+          "matdo_km2": 7593.07,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20257/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.886422873002736,
+            0.279621555656503,
+            1.8880764677492452,
+            0.2808142438541456,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20200",
+          "ten_xa": "Hòa Khánh",
+          "sap_nhap": "Hòa Khánh Nam, Hòa Minh, Hòa Sơn ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 8,
+          "dtich_km2": 40.93,
+          "dan_so": 112518,
+          "matdo_km2": 2749.03,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20200/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8851850505906365,
+            0.2779501410983301,
+            1.888204592369634,
+            0.27916707191928325,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20332",
+          "ten_xa": "Hòa Tiến",
+          "sap_nhap": "Hòa Khương, Hòa Tiến",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 14,
+          "dtich_km2": 65.9,
+          "dan_so": 38823,
+          "matdo_km2": 589.12,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20332/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8840679002430203,
+            0.277822225917452,
+            1.8878242502190394,
+            0.2796482068341801,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20320",
+          "ten_xa": "Hòa Vang",
+          "sap_nhap": "Hòa Phong, Hòa Phú thành",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 13,
+          "dtich_km2": 107.61,
+          "dan_so": 26712,
+          "matdo_km2": 248.23,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20320/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8881257034874446,
+            0.27825370621512996,
+            1.88912836023613,
+            0.2797525077102799,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20314",
+          "ten_xa": "Hòa Xuân",
+          "sap_nhap": "Hòa Xuân, Hòa Châu, Hòa Phước ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 12,
+          "dtich_km2": 27.96,
+          "dan_so": 85580,
+          "matdo_km2": 3060.8,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20314/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.945194671355372,
+            0.27938679141881667,
+            1.968335817374641,
+            0.29882000289551525,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20333",
+          "ten_xa": "Hoàng Sa",
+          "sap_nhap": "Hoàng Sa",
+          "tru_so": "đang cập nhật",
+          "loai": "Đặc khu",
+          "cap": 2,
+          "stt": 16,
+          "dtich_km2": 350,
+          "dan_so": 0,
+          "matdo_km2": 0,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20333/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8902557207598707,
+            0.2767146574274285,
+            1.8912596515989104,
+            0.2772645583148539,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20410",
+          "ten_xa": "Hội An",
+          "sap_nhap": "Minh An, Cẩm Phô, Sơn Phong, Cẩm Nam, Cẩm Kim ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 65,
+          "dtich_km2": 10.81,
+          "dan_so": 37222,
+          "matdo_km2": 3443.29,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20410/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8906900983041075,
+            0.27678586686090967,
+            1.8917896382795714,
+            0.27756280017743473,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20413",
+          "ten_xa": "Hội An Đông",
+          "sap_nhap": "Cẩm Châu, Cửa Đại, Cẩm Thanh ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 66,
+          "dtich_km2": 18.22,
+          "dan_so": 31109,
+          "matdo_km2": 1707.41,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20413/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8900098911347267,
+            0.27702663503122255,
+            1.89128935710278,
+            0.27789268485935464,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20401",
+          "ten_xa": "Hội An Tây",
+          "sap_nhap": "Thanh Hà, Tân An, Cẩm An, Cẩm Hà ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 67,
+          "dtich_km2": 18.09,
+          "dan_so": 42370,
+          "matdo_km2": 2342.18,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20401/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.871176915841082,
+            0.2744536531946398,
+            1.8745241431871427,
+            0.2774722524958417,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20443",
+          "ten_xa": "Hùng Sơn",
+          "sap_nhap": "Ch’ơm,  Gari, Tr’hy, Axan",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 86,
+          "dtich_km2": 287.95,
+          "dan_so": 7958,
+          "matdo_km2": 27.64,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20443/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8931568943089983,
+            0.27064148758914164,
+            1.8941139979642072,
+            0.27180443537633003,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20350",
+          "ten_xa": "Hương Trà",
+          "sap_nhap": "An Sơn, Hòa Hương, Tam Ngọc",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 25,
+          "dtich_km2": 14.64,
+          "dan_so": 33523,
+          "matdo_km2": 2289.82,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20350/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8796279746121642,
+            0.269143977637638,
+            1.8822332973997862,
+            0.2719397332999453,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20722",
+          "ten_xa": "Khâm Đức",
+          "sap_nhap": "Khâm Đức, Phước Xuân",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 90,
+          "dtich_km2": 161.98,
+          "dan_so": 9741,
+          "matdo_km2": 60.14,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20722/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.873777683319357,
+            0.2700834011075232,
+            1.8769346697769493,
+            0.27283620421693927,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20704",
+          "ten_xa": "La Dêê",
+          "sap_nhap": "Đắc Tôi, La Dêê",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 78,
+          "dtich_km2": 184.81,
+          "dan_so": 2930,
+          "matdo_km2": 15.85,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20704/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8718550286153597,
+            0.27170606861968793,
+            1.8753179363842423,
+            0.27491565930093553,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20698",
+          "ten_xa": "La Êê",
+          "sap_nhap": "Chơ Chun, La Êê",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 79,
+          "dtich_km2": 243.12,
+          "dan_so": 2371,
+          "matdo_km2": 9.75,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20698/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8871619501277859,
+            0.26842165567340776,
+            1.8899985988544672,
+            0.2706731653150648,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20875",
+          "ten_xa": "Lãnh Ngọc",
+          "sap_nhap": "Tiên Lãnh, Tiên Ngọc, Tiên Hiệp",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 30,
+          "dtich_km2": 161.14,
+          "dan_so": 14847,
+          "matdo_km2": 92.14,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20875/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8856339143676644,
+            0.28033022914598227,
+            1.8876748325817765,
+            0.2816872575459935,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20197",
+          "ten_xa": "Liên Chiểu",
+          "sap_nhap": "Hòa Khánh Bắc, Hòa Liên (1 phần)",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 10,
+          "dtich_km2": 41.19,
+          "dan_so": 70628,
+          "matdo_km2": 1714.69,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20197/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8746230684491452,
+            0.2717524071113285,
+            1.8783341096777828,
+            0.27537881732453656,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20707",
+          "ten_xa": "Nam Giang",
+          "sap_nhap": "Zuôih, Chà Vàl",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 76,
+          "dtich_km2": 262.94,
+          "dan_so": 4979,
+          "matdo_km2": 18.94,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20707/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8892622095364657,
+            0.27597725581846044,
+            1.8913485412177142,
+            0.2769466989514806,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20599",
+          "ten_xa": "Nam Phước",
+          "sap_nhap": "Nam Phước, Duy Phước, Duy Vinh",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 56,
+          "dtich_km2": 38.85,
+          "dan_so": 53498,
+          "matdo_km2": 1377.04,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20599/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8865070502325596,
+            0.26184272432447714,
+            1.8888425800244084,
+            0.2661396725830095,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20944",
+          "ten_xa": "Nam Trà My",
+          "sap_nhap": "Trà Mai, Trà Don",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 39,
+          "dtich_km2": 178.31,
+          "dan_so": 7395,
+          "matdo_km2": 41.47,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20944/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8887405480763366,
+            0.27848477035480146,
+            1.8899616502342025,
+            0.28024245653789986,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20285",
+          "ten_xa": "Ngũ Hành Sơn",
+          "sap_nhap": "Mỹ An, Khuê Mỹ, Hòa Hải, Hòa Quý ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 7,
+          "dtich_km2": 40.19,
+          "dan_so": 115944,
+          "matdo_km2": 2884.9,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20285/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8850682880636782,
+            0.2729667897515732,
+            1.887886488660166,
+            0.2751498824865531,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20656",
+          "ten_xa": "Nông Sơn",
+          "sap_nhap": "Trung Phước, Quế Lộc",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 53,
+          "dtich_km2": 112.53,
+          "dan_so": 21018,
+          "matdo_km2": 186.78,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20656/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8947372201335093,
+            0.26814933195021917,
+            1.897858584421068,
+            0.2702862956330682,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20965",
+          "ten_xa": "Núi Thành",
+          "sap_nhap": "Núi Thành, Tam Quang, Tam Nghĩa, Tam Hiệp, Tam Giang ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 17,
+          "dtich_km2": 124.75,
+          "dan_so": 69406,
+          "matdo_km2": 556.36,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20965/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8914355458809269,
+            0.268636156638477,
+            1.893868534858206,
+            0.27142541967596745,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20392",
+          "ten_xa": "Phú Ninh",
+          "sap_nhap": "Tam Dân, Tam Đại, Tam Lãnh",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 29,
+          "dtich_km2": 131.35,
+          "dan_so": 26954,
+          "matdo_km2": 205.21,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20392/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8837053255442104,
+            0.27436437960340054,
+            1.8867910676617365,
+            0.2765739489831328,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20542",
+          "ten_xa": "Phú Thuận",
+          "sap_nhap": "Đại Tân, Đại Thắng, Đại Chánh, Đại Thạnh ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 73,
+          "dtich_km2": 130.89,
+          "dan_so": 27575,
+          "matdo_km2": 210.67,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20542/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8807599253518381,
+            0.26549611732792144,
+            1.8823807777215804,
+            0.2693364001876697,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20740",
+          "ten_xa": "Phước Chánh",
+          "sap_nhap": "Phước Công, Phước Chánh",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 92,
+          "dtich_km2": 107.56,
+          "dan_so": 4466,
+          "matdo_km2": 41.52,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20740/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.881690674535341,
+            0.2681994927129208,
+            1.8853576112937813,
+            0.27175792235176477,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20728",
+          "ten_xa": "Phước Hiệp",
+          "sap_nhap": "Phước Hòa, Phước Hiệp",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 94,
+          "dtich_km2": 340.05,
+          "dan_so": 4529,
+          "matdo_km2": 13.32,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20728/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8790120304658435,
+            0.2657967502915784,
+            1.8813830428013842,
+            0.2707094332569219,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20734",
+          "ten_xa": "Phước Năng",
+          "sap_nhap": "Phước Đức, Phước Mỹ, Phước Năng",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 91,
+          "dtich_km2": 257.1,
+          "dan_so": 8452,
+          "matdo_km2": 32.87,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20734/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8814008626130478,
+            0.2651816089967124,
+            1.884337658332209,
+            0.26937748523826205,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20752",
+          "ten_xa": "Phước Thành",
+          "sap_nhap": "Phước Lộc, Phước Kim, Phước Thành",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 93,
+          "dtich_km2": 286.65,
+          "dan_so": 4651,
+          "matdo_km2": 16.23,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20752/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8843691091653296,
+            0.2686409562939208,
+            1.8875959087930012,
+            0.27183305877606284,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20770",
+          "ten_xa": "Phước Trà",
+          "sap_nhap": "Sông Trà, Phước Gia, Phước Trà",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 89,
+          "dtich_km2": 196.22,
+          "dan_so": 6933,
+          "matdo_km2": 35.33,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20770/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8931853082692203,
+            0.27165800225208836,
+            1.8946723113386277,
+            0.2730704623091418,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20356",
+          "ten_xa": "Quảng Phú",
+          "sap_nhap": "An Phú, Tam Thanh, Tam Phú ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 24,
+          "dtich_km2": 36.21,
+          "dan_so": 29401,
+          "matdo_km2": 811.96,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20356/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.882117756603304,
+            0.27116606374912117,
+            1.8866963311899385,
+            0.2748183746484289,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20669",
+          "ten_xa": "Quế Phước",
+          "sap_nhap": "Quế Lâm, Phước Ninh, Ninh Phước",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 54,
+          "dtich_km2": 359.11,
+          "dan_so": 14162,
+          "matdo_km2": 39.44,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20669/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.887042971032677,
+            0.2726082642166289,
+            1.8893164020097402,
+            0.2742712488345141,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20641",
+          "ten_xa": "Quế Sơn",
+          "sap_nhap": "Đông Phú, Quế Minh, Quế An, Quế Long, Quế Phong ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 51,
+          "dtich_km2": 94.1,
+          "dan_so": 34122,
+          "matdo_km2": 362.61,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20641/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8878863490338256,
+            0.2732080117074914,
+            1.890826687771368,
+            0.27529292967204655,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20662",
+          "ten_xa": "Quế Sơn Trung",
+          "sap_nhap": "Quế Mỹ, Quế Hiệp, Quế Thuận, Quế Châu",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 50,
+          "dtich_km2": 111.37,
+          "dan_so": 33300,
+          "matdo_km2": 299,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20662/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8884678403807127,
+            0.27003671355003317,
+            1.8907223868952694,
+            0.27233723203708643,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20857",
+          "ten_xa": "Sơn Cẩm Hà",
+          "sap_nhap": "Tiên Sơn, Tiên Hà, Tiên Châu",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 33,
+          "dtich_km2": 118.75,
+          "dan_so": 17608,
+          "matdo_km2": 148.28,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20857/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8886848895264912,
+            0.28062674313260405,
+            1.8908626590072521,
+            0.2819684475417817,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20263",
+          "ten_xa": "Sơn Trà",
+          "sap_nhap": "Thọ Quang, Nại Hiên Đông, Mân Thái ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 6,
+          "dtich_km2": 56.03,
+          "dan_so": 86890,
+          "matdo_km2": 1550.78,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20263/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8798732806385317,
+            0.2772735642137943,
+            1.8826486857617606,
+            0.28044222692408277,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20476",
+          "ten_xa": "Sông Kôn",
+          "sap_nhap": "A Ting, Jơ Ngây, Sông Kôn",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 81,
+          "dtich_km2": 212.94,
+          "dan_so": 8746,
+          "matdo_km2": 41.07,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20476/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8817488463593097,
+            0.27769364751145675,
+            1.8846776310172044,
+            0.28038220505110645,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20485",
+          "ten_xa": "Sông Vàng",
+          "sap_nhap": "xã Tư, xã Ba",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 80,
+          "dtich_km2": 183.63,
+          "dan_so": 7024,
+          "matdo_km2": 38.25,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20485/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8942534148648567,
+            0.2693711671463699,
+            1.896121248777048,
+            0.2710919221624961,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20984",
+          "ten_xa": "Tam Anh",
+          "sap_nhap": "Tam Hòa, Tam Anh Bắc, Tam Anh Nam",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 19,
+          "dtich_km2": 68.84,
+          "dan_so": 31026,
+          "matdo_km2": 450.7,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20984/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8959101162974346,
+            0.2700449515041026,
+            1.8971407304997225,
+            0.27607985674386853,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20992",
+          "ten_xa": "Tam Hải",
+          "sap_nhap": "Không sắp xếp",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 22,
+          "dtich_km2": 13.32,
+          "dan_so": 10312,
+          "matdo_km2": 774.17,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20992/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8929262315950546,
+            0.27124116526683434,
+            1.8937203040448347,
+            0.2718111548939501,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20341",
+          "ten_xa": "Tam Kỳ",
+          "sap_nhap": "An Mỹ, An Xuân, Trường Xuân",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 23,
+          "dtich_km2": 8.36,
+          "dan_so": 44075,
+          "matdo_km2": 5272.13,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20341/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8924272943217868,
+            0.2671743037635918,
+            1.8964808040562515,
+            0.269260548178378,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "21004",
+          "ten_xa": "Tam Mỹ",
+          "sap_nhap": "Tam Mỹ Đông, Tam Mỹ Tây, Tam Trà",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 18,
+          "dtich_km2": 173.14,
+          "dan_so": 18064,
+          "matdo_km2": 104.33,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/21004/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8933842408973633,
+            0.270196987135243,
+            1.8955002780824812,
+            0.27205597222812733,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20971",
+          "ten_xa": "Tam Xuân",
+          "sap_nhap": "Tam Xuân I, Tam Xuân II, Tam Tiến ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 21,
+          "dtich_km2": 66.92,
+          "dan_so": 42834,
+          "matdo_km2": 640.08,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20971/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.892231143748473,
+            0.2775525725480181,
+            1.8944428354485754,
+            0.2789042672218353,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20434",
+          "ten_xa": "Tân Hiệp",
+          "sap_nhap": "Tân Hiệp",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 68,
+          "dtich_km2": 16.43,
+          "dan_so": 2614,
+          "matdo_km2": 159.1,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20434/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.874079799812877,
+            0.2746520971305916,
+            1.8782055138184963,
+            0.27951664391516556,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20455",
+          "ten_xa": "Tây Giang",
+          "sap_nhap": "Atiêng, Dang, Anông, Lăng",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 85,
+          "dtich_km2": 400.45,
+          "dan_so": 8629,
+          "matdo_km2": 21.55,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20455/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.890499403630034,
+            0.2713254123098277,
+            1.8928859668492117,
+            0.2728269190653183,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20380",
+          "ten_xa": "Tây Hồ",
+          "sap_nhap": "Tam An, Tam Thành, Tam Phước, Tam Lộc",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 27,
+          "dtich_km2": 75.67,
+          "dan_so": 35493,
+          "matdo_km2": 469.05,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20380/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.890718529717622,
+            0.274232083646099,
+            1.8929257952627416,
+            0.27631918327221955,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20794",
+          "ten_xa": "Thăng An",
+          "sap_nhap": "Bình Triều, Bình Giang, Bình Đào, Bình Minh, Bình Dương ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 45,
+          "dtich_km2": 80.98,
+          "dan_so": 51988,
+          "matdo_km2": 641.99,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20794/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.890375101280707,
+            0.2733553174963599,
+            1.891967312797424,
+            0.27548409558501696,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20791",
+          "ten_xa": "Thăng Bình",
+          "sap_nhap": "Hà Lam, Bình Nguyên, Bình Quý, Bình Phục",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 44,
+          "dtich_km2": 68.91,
+          "dan_so": 54415,
+          "matdo_km2": 789.65,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20791/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8914010407216146,
+            0.27260587311555373,
+            1.8929550469810048,
+            0.2744371947397934,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20848",
+          "ten_xa": "Thăng Điền",
+          "sap_nhap": "Bình An, Bình Trung, Bình Tú",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 47,
+          "dtich_km2": 61.59,
+          "dan_so": 42280,
+          "matdo_km2": 686.48,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20848/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8900805769694327,
+            0.27198064381761194,
+            1.8918089241678056,
+            0.27385858318617273,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20827",
+          "ten_xa": "Thăng Phú",
+          "sap_nhap": "Bình Phú, Bình Quế",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 48,
+          "dtich_km2": 60.5,
+          "dan_so": 17266,
+          "matdo_km2": 285.39,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20827/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8920871820104512,
+            0.2727947875537899,
+            1.893933530919551,
+            0.27469412465897963,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20836",
+          "ten_xa": "Thăng Trường",
+          "sap_nhap": "Bình Nam, Bình Hải, Bình Sa",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 46,
+          "dtich_km2": 63.79,
+          "dan_so": 24803,
+          "matdo_km2": 388.82,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20836/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8894828715137948,
+            0.2684641544406937,
+            1.8916266419807273,
+            0.2704766586945828,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20878",
+          "ten_xa": "Thạnh Bình",
+          "sap_nhap": "Tiên Lập, Tiên Lộc, Tiên An, Tiên Cảnh",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 32,
+          "dtich_km2": 100.89,
+          "dan_so": 24775,
+          "matdo_km2": 245.56,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20878/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8878623158500254,
+            0.28016794843213183,
+            1.888700894195731,
+            0.2806569198753702,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20209",
+          "ten_xa": "Thanh Khê",
+          "sap_nhap": "Xuân Hà, Chính Gián, Thạc Gián, Thanh Khê Tây, Thanh Khê Đông ",
+          "tru_so": "đang cập nhật",
+          "loai": "Phường",
+          "cap": 2,
+          "stt": 3,
+          "dtich_km2": 7.92,
+          "dan_so": 201240,
+          "matdo_km2": 25409.09,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20209/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8788698733982683,
+            0.27371424445703213,
+            1.88300024743299,
+            0.27626659650185675,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20695",
+          "ten_xa": "Thạnh Mỹ",
+          "sap_nhap": "Thạnh Mỹ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 74,
+          "dtich_km2": 207.28,
+          "dan_so": 9072,
+          "matdo_km2": 43.77,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20695/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8856513327536,
+            0.27456601749188325,
+            1.888295942902684,
+            0.2766770281287553,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20611",
+          "ten_xa": "Thu Bồn",
+          "sap_nhap": "Duy Châu, Duy Hoà, Duy Phú, Duy Tân",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 58,
+          "dtich_km2": 108.77,
+          "dan_so": 36909,
+          "matdo_km2": 339.33,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20611/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8814825614753337,
+            0.27464228838019533,
+            1.8844504066018866,
+            0.27815998203429737,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20506",
+          "ten_xa": "Thượng Đức",
+          "sap_nhap": "Đại Lãnh, Đại Hưng, Đại Sơn",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 71,
+          "dtich_km2": 216.37,
+          "dan_so": 22520,
+          "matdo_km2": 104.08,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20506/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8900273967871246,
+            0.2696013586214156,
+            1.8918111232826627,
+            0.2714698732120156,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20854",
+          "ten_xa": "Tiên Phước",
+          "sap_nhap": "Tiên Kỳ, Tiên Mỹ, Tiên Phong, Tiên Thọ",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 31,
+          "dtich_km2": 74.63,
+          "dan_so": 28137,
+          "matdo_km2": 377.02,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20854/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8839950676533346,
+            0.26651788543191723,
+            1.8880993839223246,
+            0.2693793352872695,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20920",
+          "ten_xa": "Trà Đốc",
+          "sap_nhap": "Trà Bui, Trà Đốc",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 37,
+          "dtich_km2": 233.61,
+          "dan_so": 10475,
+          "matdo_km2": 44.84,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20920/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.888533586933636,
+            0.26386372833182387,
+            1.8903385889927553,
+            0.26668173694209446,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20929",
+          "ten_xa": "Trà Giáp",
+          "sap_nhap": "Trà Ka, Trà Giáp",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 35,
+          "dtich_km2": 121.55,
+          "dan_so": 5939,
+          "matdo_km2": 48.86,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20929/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8836790059790902,
+            0.2642875117275011,
+            1.886921967355636,
+            0.2672853765171891,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20938",
+          "ten_xa": "Trà Leng",
+          "sap_nhap": "Trà Dơn, Trà Leng",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 43,
+          "dtich_km2": 221.15,
+          "dan_so": 6586,
+          "matdo_km2": 29.78,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20938/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8895915531663168,
+            0.26666705872308455,
+            1.8931503842308888,
+            0.2688028704886283,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20908",
+          "ten_xa": "Trà Liên",
+          "sap_nhap": "Trà Đông, Trà Nú, Trà Kót",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 34,
+          "dtich_km2": 178.15,
+          "dan_so": 7052,
+          "matdo_km2": 39.58,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20908/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.884082875168002,
+            0.2609496917061099,
+            1.887799972689145,
+            0.2634715877554857,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20950",
+          "ten_xa": "Trà Linh",
+          "sap_nhap": "Trà Nam, Trà Linh",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 42,
+          "dtich_km2": 158.19,
+          "dan_so": 7088,
+          "matdo_km2": 44.81,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20950/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8875922959614497,
+            0.2668187103817904,
+            1.890390076205689,
+            0.268850134004772,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20900",
+          "ten_xa": "Trà My",
+          "sap_nhap": "Trà My, Trà Sơn, Trà Giang, Trà Dương",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 38,
+          "dtich_km2": 130.6,
+          "dan_so": 19956,
+          "matdo_km2": 152.8,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20900/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8866437269662832,
+            0.2648141124694127,
+            1.8902001669297799,
+            0.26773666630187676,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20923",
+          "ten_xa": "Trà Tân",
+          "sap_nhap": "Trà Giác, Trà Tân",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 36,
+          "dtich_km2": 183.08,
+          "dan_so": 6293,
+          "matdo_km2": 34.37,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20923/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8847559963006186,
+            0.2625438754448805,
+            1.8870368623802953,
+            0.26595459786912806,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20941",
+          "ten_xa": "Trà Tập",
+          "sap_nhap": "Trà Cang, Trà Tập",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 40,
+          "dtich_km2": 183.17,
+          "dan_so": 8384,
+          "matdo_km2": 45.77,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20941/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8874906130792284,
+            0.26231171174778106,
+            1.8894979162519479,
+            0.26440071378278535,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20959",
+          "ten_xa": "Trà Vân",
+          "sap_nhap": "Trà Vinh, Trà Vân",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 41,
+          "dtich_km2": 85.58,
+          "dan_so": 5342,
+          "matdo_km2": 62.42,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20959/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8867023176692725,
+            0.270376319715886,
+            1.8894576864126886,
+            0.27304588807327423,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20767",
+          "ten_xa": "Việt An",
+          "sap_nhap": "Thăng Phước, Bình Sơn, Quế Thọ, Bình Lâm",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 88,
+          "dtich_km2": 150.17,
+          "dan_so": 26196,
+          "matdo_km2": 174.44,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20767/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8851818740913981,
+            0.27634848735035994,
+            1.8869614117967317,
+            0.2770704951553255,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20539",
+          "ten_xa": "Vu Gia",
+          "sap_nhap": "Đại Phong, Đại Minh, Đại Cường",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 72,
+          "dtich_km2": 25.12,
+          "dan_so": 27649,
+          "matdo_km2": 1100.68,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20539/tileset.json"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.8895113029273103,
+            0.2749357829472108,
+            1.8911106004807903,
+            0.27627539296128645,
+            0,
+            300
+          ]
+        },
+        "geometricError": 100,
+        "extras": {
+          "ma_xa": "20650",
+          "ten_xa": "Xuân Phú",
+          "sap_nhap": "Hương An, Quế Xuân 1, Quế Xuân 2, Quế Phú",
+          "tru_so": "đang cập nhật",
+          "loai": "Xã",
+          "cap": 2,
+          "stt": 52,
+          "dtich_km2": 51.99,
+          "dan_so": 37083,
+          "matdo_km2": 713.27,
+          "ma_tinh": "48",
+          "ten_tinh": "Đà Nẵng"
+        },
+        "content": {
+          "uri": "wards/20650/tileset.json"
+        }
+      }
+    ]
+  }
+}

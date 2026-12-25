@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8895915531663168,
+        0.26666705872308455,
+        1.8931503842308888,
+        0.2688028704886283,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20908",
+      "ten_xa": "Trà Liên",
+      "sap_nhap": "Trà Đông, Trà Nú, Trà Kót",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 34,
+      "dtich_km2": 178.15,
+      "dan_so": 7052,
+      "matdo_km2": 39.58,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

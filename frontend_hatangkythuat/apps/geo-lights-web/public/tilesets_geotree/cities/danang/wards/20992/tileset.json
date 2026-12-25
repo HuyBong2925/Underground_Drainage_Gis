@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8959101162974346,
+        0.2700449515041026,
+        1.8971407304997225,
+        0.27607985674386853,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20992",
+      "ten_xa": "Tam Hải",
+      "sap_nhap": "Không sắp xếp",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 22,
+      "dtich_km2": 13.32,
+      "dan_so": 10312,
+      "matdo_km2": 774.17,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

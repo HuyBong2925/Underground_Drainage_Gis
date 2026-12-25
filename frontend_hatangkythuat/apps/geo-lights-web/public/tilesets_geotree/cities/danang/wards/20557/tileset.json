@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8872811212091114,
+        0.2774221789996024,
+        1.889108847455092,
+        0.2786531422677409,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20557",
+      "ten_xa": "Điện Bàn Bắc",
+      "sap_nhap": "Điện Thắng Bắc, Điện Hòa, Điện Tiến ",
+      "tru_so": "đang cập nhật",
+      "loai": "Phường",
+      "cap": 2,
+      "stt": 62,
+      "dtich_km2": 36.39,
+      "dan_so": 30780,
+      "matdo_km2": 845.84,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

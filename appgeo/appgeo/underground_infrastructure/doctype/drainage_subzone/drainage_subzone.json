@@ -1,0 +1,207 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-05-05 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "subzone_code",
+    "subzone_name",
+    "catchment_zone",
+    "area_code",
+    "road_id",
+    "total_assets",
+    "design_flow_m3s",
+    "main_outlet",
+    "management_units_id",
+    "section_boundary",
+    "boundary_geojson",
+    "geometry_type",
+    "centroid_lat",
+    "centroid_lng",
+    "bbox",
+    "boundary_area_ha",
+    "boundary_length_m",
+    "section_map_style",
+    "map_color",
+    "map_opacity",
+    "risk_level",
+    "description",
+    "change_reason",
+    "is_active"
+  ],
+  "fields": [
+    {
+      "fieldname": "subzone_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Subzone Code",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "subzone_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Subzone Name",
+      "reqd": 1
+    },
+    {
+      "fieldname": "catchment_zone",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Catchment Zone",
+      "options": "Catchment Zone",
+      "reqd": 1
+    },
+    {
+      "fieldname": "area_code",
+      "fieldtype": "Text",
+      "label": "Area Code"
+    },
+    {
+      "fieldname": "road_id",
+      "fieldtype": "Text",
+      "label": "Road ID"
+    },
+    {
+      "fieldname": "total_assets",
+      "fieldtype": "Int",
+      "label": "Total Assets"
+    },
+    {
+      "fieldname": "design_flow_m3s",
+      "fieldtype": "Float",
+      "label": "Design Flow (m³/s)"
+    },
+    {
+      "fieldname": "main_outlet",
+      "fieldtype": "Link",
+      "label": "Main Outlet",
+      "options": "Underground Asset"
+    },
+    {
+      "fieldname": "management_units_id",
+      "fieldtype": "Text",
+      "label": "Management Units ID"
+    },
+    {
+      "fieldname": "section_boundary",
+      "fieldtype": "Section Break",
+      "label": "Boundary Geometry"
+    },
+    {
+      "fieldname": "boundary_geojson",
+      "fieldtype": "Long Text",
+      "label": "Polygon GeoJSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "geometry_type",
+      "fieldtype": "Select",
+      "label": "Geometry Type",
+      "options": "\nPolygon\nMultiPolygon",
+      "reqd": 1
+    },
+    {
+      "fieldname": "centroid_lat",
+      "fieldtype": "Float",
+      "label": "Centroid Latitude",
+      "read_only": 1
+    },
+    {
+      "fieldname": "centroid_lng",
+      "fieldtype": "Float",
+      "label": "Centroid Longitude",
+      "read_only": 1
+    },
+    {
+      "fieldname": "bbox",
+      "fieldtype": "Long Text",
+      "label": "Bounding Box",
+      "read_only": 1
+    },
+    {
+      "fieldname": "boundary_area_ha",
+      "fieldtype": "Float",
+      "label": "Boundary Area (ha)",
+      "read_only": 1
+    },
+    {
+      "fieldname": "boundary_length_m",
+      "fieldtype": "Float",
+      "label": "Boundary Length (m)",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_map_style",
+      "fieldtype": "Section Break",
+      "label": "Map Style"
+    },
+    {
+      "fieldname": "map_color",
+      "fieldtype": "Data",
+      "label": "Map Color"
+    },
+    {
+      "fieldname": "map_opacity",
+      "fieldtype": "Float",
+      "label": "Map Opacity"
+    },
+    {
+      "fieldname": "risk_level",
+      "fieldtype": "Select",
+      "label": "Risk Level",
+      "options": "\nLow\nMedium\nHigh\nCritical"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "change_reason",
+      "fieldtype": "Small Text",
+      "hidden": 1,
+      "label": "Change Reason",
+      "no_copy": 1
+    },
+    {
+      "default": "1",
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "label": "Is Active"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-05-05 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Drainage Subzone",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "subzone_name"
+}

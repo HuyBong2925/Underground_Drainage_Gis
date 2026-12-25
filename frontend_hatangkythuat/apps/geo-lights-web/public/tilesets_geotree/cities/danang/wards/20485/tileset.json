@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8817488463593097,
+        0.27769364751145675,
+        1.8846776310172044,
+        0.28038220505110645,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20485",
+      "ten_xa": "Sông Vàng",
+      "sap_nhap": "xã Tư, xã Ba",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 80,
+      "dtich_km2": 183.63,
+      "dan_so": 7024,
+      "matdo_km2": 38.25,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

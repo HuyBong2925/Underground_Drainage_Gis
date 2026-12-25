@@ -1,0 +1,89 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-06-24 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "infrastructure_type",
+    "asset_subtype",
+    "gis_directory_id",
+    "display_name_vi",
+    "is_active",
+    "layer_properties"
+  ],
+  "fields": [
+    {
+      "fieldname": "infrastructure_type",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Infrastructure Type",
+      "options": "Infrastructure Type",
+      "reqd": 1
+    },
+    {
+      "fieldname": "asset_subtype",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Asset Subtype",
+      "reqd": 1
+    },
+    {
+      "fieldname": "gis_directory_id",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "GIS Directory ID",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "display_name_vi",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Display Name (VI)"
+    },
+    {
+      "default": "1",
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "label": "Is Active"
+    },
+    {
+      "fieldname": "layer_properties",
+      "fieldtype": "Table",
+      "label": "Layer Properties",
+      "options": "Underground GIS Layer Property"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-06-24 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Underground GIS Layer",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "display_name_vi"
+}

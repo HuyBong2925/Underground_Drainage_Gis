@@ -1,0 +1,56 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-04-21 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "file_url",
+  "attachment_name",
+  "media_name",
+  "image_label"
+ ],
+ "fields": [
+  {
+   "fieldname": "file_url",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "File URL",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tên ảnh"
+  },
+  {
+   "fieldname": "media_name",
+   "fieldtype": "Link",
+   "label": "Attachment",
+   "options": "Attachment"
+  },
+  {
+   "fieldname": "image_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nhãn (trước/sau...)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-21 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tree Management",
+ "name": "Green Tree Inspection Image",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "search_index": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

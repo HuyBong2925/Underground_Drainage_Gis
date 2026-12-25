@@ -1,0 +1,255 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "hash",
+  "creation": "2026-06-29 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "naming_rule": "Random",
+  "field_order": [
+    "spec_code",
+    "spec_name",
+    "infrastructure_type",
+    "asset_subtype",
+    "manufacturer",
+    "standard_code",
+    "nominal_size",
+    "rated_capacity",
+    "design_lifespan_years",
+    "unit_cost",
+    "section_default_style",
+    "default_2d",
+    "default_model_3d_url",
+    "default_3d_properties",
+    "render_geometry_type",
+    "cesium_render_type",
+    "section_line_style",
+    "line_color",
+    "line_width",
+    "line_dash",
+    "section_3d_pipe",
+    "pipe_diameter_m",
+    "default_depth_m",
+    "pipe_3d_color",
+    "pipe_3d_opacity",
+    "section_polygon_style",
+    "polygon_fill_color",
+    "polygon_stroke_color",
+    "polygon_fill_opacity",
+    "style_json",
+    "is_active",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "spec_code",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Spec Code",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "spec_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Spec Name",
+      "reqd": 1
+    },
+    {
+      "fieldname": "infrastructure_type",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "label": "Infrastructure Type",
+      "options": "Infrastructure Type",
+      "reqd": 1
+    },
+    {
+      "fieldname": "asset_subtype",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Asset Subtype",
+      "description": "Khớp với asset_subtype của Underground GIS Layer tương ứng infrastructure_type này"
+    },
+    {
+      "fieldname": "manufacturer",
+      "fieldtype": "Data",
+      "label": "Manufacturer"
+    },
+    {
+      "fieldname": "standard_code",
+      "fieldtype": "Data",
+      "label": "Standard Code"
+    },
+    {
+      "fieldname": "nominal_size",
+      "fieldtype": "Data",
+      "label": "Nominal Size"
+    },
+    {
+      "fieldname": "rated_capacity",
+      "fieldtype": "Float",
+      "label": "Rated Capacity (m³/s)"
+    },
+    {
+      "fieldname": "design_lifespan_years",
+      "fieldtype": "Int",
+      "label": "Design Lifespan (years)"
+    },
+    {
+      "fieldname": "unit_cost",
+      "fieldtype": "Currency",
+      "label": "Unit Cost"
+    },
+    {
+      "fieldname": "section_default_style",
+      "fieldtype": "Section Break",
+      "label": "Default Style (giống Green Tree Species)"
+    },
+    {
+      "fieldname": "default_2d",
+      "fieldtype": "Data",
+      "label": "Default 2D Icon"
+    },
+    {
+      "fieldname": "default_model_3d_url",
+      "fieldtype": "Data",
+      "label": "Default 3D Model URL"
+    },
+    {
+      "fieldname": "default_3d_properties",
+      "fieldtype": "JSON",
+      "label": "Default 3D Properties"
+    },
+    {
+      "fieldname": "render_geometry_type",
+      "fieldtype": "Select",
+      "label": "Render Geometry Type",
+      "options": "\nPoint\nLineString\nPolygon"
+    },
+    {
+      "fieldname": "cesium_render_type",
+      "fieldtype": "Select",
+      "label": "Cesium Render Type",
+      "options": "\nBillboard\nModel\nPolyline\nPolylineVolume\nPolygon"
+    },
+    {
+      "fieldname": "section_line_style",
+      "fieldtype": "Section Break",
+      "label": "Style 2D — LineString"
+    },
+    {
+      "fieldname": "line_color",
+      "fieldtype": "Data",
+      "label": "Line Color",
+      "description": "Hex color, e.g. #1976D2"
+    },
+    {
+      "fieldname": "line_width",
+      "fieldtype": "Float",
+      "label": "Line Width (px)"
+    },
+    {
+      "fieldname": "line_dash",
+      "fieldtype": "Select",
+      "label": "Line Dash",
+      "options": "\nsolid\ndashed\ndotted"
+    },
+    {
+      "fieldname": "section_3d_pipe",
+      "fieldtype": "Section Break",
+      "label": "3D Pipe — Cesium PolylineVolume (Drain Pipe / Channel)"
+    },
+    {
+      "fieldname": "pipe_diameter_m",
+      "fieldtype": "Float",
+      "label": "Pipe Diameter (m)",
+      "description": "Đường kính ống, dùng để Cesium dựng PolylineVolume"
+    },
+    {
+      "fieldname": "default_depth_m",
+      "fieldtype": "Float",
+      "label": "Default Depth (m)",
+      "description": "Độ sâu tim ống so với mặt đất"
+    },
+    {
+      "fieldname": "pipe_3d_color",
+      "fieldtype": "Data",
+      "label": "Pipe 3D Color",
+      "description": "Hex color cho ống Cesium, e.g. #78909C"
+    },
+    {
+      "fieldname": "pipe_3d_opacity",
+      "fieldtype": "Float",
+      "label": "Pipe 3D Opacity",
+      "description": "0.0 – 1.0"
+    },
+    {
+      "fieldname": "section_polygon_style",
+      "fieldtype": "Section Break",
+      "label": "Style Polygon (Retention Pond)"
+    },
+    {
+      "fieldname": "polygon_fill_color",
+      "fieldtype": "Data",
+      "label": "Polygon Fill Color"
+    },
+    {
+      "fieldname": "polygon_stroke_color",
+      "fieldtype": "Data",
+      "label": "Polygon Stroke Color"
+    },
+    {
+      "fieldname": "polygon_fill_opacity",
+      "fieldtype": "Float",
+      "label": "Polygon Fill Opacity",
+      "description": "0.0 – 1.0"
+    },
+    {
+      "fieldname": "style_json",
+      "fieldtype": "JSON",
+      "label": "Advanced Style JSON",
+      "description": "Dự phòng cho style nâng cao"
+    },
+    {
+      "default": "1",
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "label": "Is Active"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Small Text",
+      "label": "Notes"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-06-29 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Underground Infrastructure",
+  "name": "Underground Asset Spec",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "title_field": "spec_name"
+}

@@ -1,0 +1,91 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-05-27 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "type_name",
+    "entity_kind",
+    "sector",
+    "description",
+    "icon",
+    "color",
+    "allow_mapping",
+    "extra_schema",
+    "sub_table_schema"
+  ],
+  "fields": [
+    {
+      "fieldname": "type_name",
+      "fieldtype": "Data",
+      "label": "Tên loại cơ sở",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "entity_kind",
+      "fieldtype": "Select",
+      "label": "Phân loại thực thể",
+      "options": "co_so\ndoi_tuong",
+      "default": "co_so",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "sector",
+      "fieldtype": "Data",
+      "label": "Lĩnh vực (sector key)",
+      "in_list_view": 1,
+      "search_index": 1
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Mô tả"
+    },
+    {
+      "fieldname": "icon",
+      "fieldtype": "Data",
+      "label": "Icon (remix icon class)"
+    },
+    {
+      "fieldname": "color",
+      "fieldtype": "Data",
+      "label": "Màu hiển thị",
+      "default": "#F44336"
+    },
+    {
+      "fieldname": "allow_mapping",
+      "fieldtype": "Check",
+      "label": "Cho phép ánh xạ (làm loại đích cho trường tích chọn)",
+      "default": "0"
+    },
+    {
+      "fieldname": "extra_schema",
+      "fieldtype": "JSON",
+      "label": "Extra Fields Schema (JSON)"
+    },
+    {
+      "fieldname": "sub_table_schema",
+      "fieldtype": "JSON",
+      "label": "Sub-Tables Schema (JSON)"
+    }
+  ],
+  "links": [],
+  "modified": "2026-05-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Dataplatform  Manager",
+  "name": "DP Facility Type",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1, "delete": 1, "email": 1, "export": 1, "print": 1,
+      "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 1
+}

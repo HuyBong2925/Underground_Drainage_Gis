@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8924272943217868,
+        0.2671743037635918,
+        1.8964808040562515,
+        0.269260548178378,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "21004",
+      "ten_xa": "Tam Mỹ",
+      "sap_nhap": "Tam Mỹ Đông, Tam Mỹ Tây, Tam Trà",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 18,
+      "dtich_km2": 173.14,
+      "dan_so": 18064,
+      "matdo_km2": 104.33,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

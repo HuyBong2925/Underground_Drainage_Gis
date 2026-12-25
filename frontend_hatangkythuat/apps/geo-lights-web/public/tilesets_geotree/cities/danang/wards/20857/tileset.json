@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8884678403807127,
+        0.27003671355003317,
+        1.8907223868952694,
+        0.27233723203708643,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20857",
+      "ten_xa": "Sơn Cẩm Hà",
+      "sap_nhap": "Tiên Sơn, Tiên Hà, Tiên Châu",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 33,
+      "dtich_km2": 118.75,
+      "dan_so": 17608,
+      "matdo_km2": 148.28,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-25 16:33:54.788101",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tree_id",
+  "project_id",
+  "area_code",
+  "road_id",
+  "name1",
+  "model3d_id",
+  "model3d_url",
+  "model3d_properties",
+  "species_id",
+    "management_units_id",
+    "execution_units_id",
+    "image_2d_url"
+ ],
+ "fields": [
+  {
+   "fieldname": "tree_id",
+   "fieldtype": "Text",
+   "in_list_view": 1,
+   "label": "Tree ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project_id",
+   "fieldtype": "Text",
+   "label": "Project ID"
+  },
+  {
+   "fieldname": "area_code",
+   "fieldtype": "Text",
+   "label": "Area Code"
+  },
+  {
+   "fieldname": "road_id",
+   "fieldtype": "Text",
+   "label": "Road ID"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Text",
+   "label": "Name"
+  },
+  {
+   "fieldname": "model3d_id",
+   "fieldtype": "Text",
+   "label": "Model3D ID"
+  },
+  {
+   "fieldname": "model3d_url",
+   "fieldtype": "Text",
+   "label": "Model3D URL "
+  },
+  {
+   "default": "{\"scale\": 1.0, \"bearing\": 0.0, \"elevation\": 0.0}",
+   "fieldname": "model3d_properties",
+   "fieldtype": "JSON",
+   "label": "Model3D Properties"
+  },
+  {
+    "fieldname": "species_id",
+    "fieldtype": "Text",
+    "label": "Species ID"
+    },
+     {
+    "fieldname": "management_units_id",
+    "fieldtype": "Text",
+    "label": "Management Units ID"
+    },
+    {
+    "fieldname": "execution_units_id",
+    "fieldtype": "Text",
+    "label": "Execution Units ID"
+    },
+    {
+    "fieldname": "image_2d_url",
+    "fieldtype": "Text",
+    "label": "Image 2D URL"
+    }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-01 10:52:16.561256",
+ "modified_by": "Administrator",
+ "module": "Streetlight Management",
+ "name": "Streetlight Mapping",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

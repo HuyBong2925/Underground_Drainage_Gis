@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <defs>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M46 118h8V40c0-14 11-25 25-25h7v-8h-7C61 7 46 22 46 40z" fill="#4b5563"/>
+  <path d="M33 118h34v8H33z" fill="#374151"/>
+  <path d="M27 126h46v2H27z" fill="#1f2937"/>
+  <path d="M73 12h21v10H73z" fill="#374151"/>
+  <ellipse cx="70" cy="17" rx="10" ry="8" fill="#facc15" filter="url(#glow)"/>
+  <path d="M66 23h30l-7 17H73z" fill="#2563eb"/>
+  <path d="M72 25h17l-4 9H76z" fill="#93c5fd"/>
+  <circle cx="50" cy="53" r="4" fill="#6b7280"/>
+</svg>

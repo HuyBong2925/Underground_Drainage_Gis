@@ -1,0 +1,65 @@
+[
+  {
+    "doctype": "Drainage Condition Style",
+    "condition_level": "Normal",
+    "display_name": "Bình thường",
+    "color": "#4CAF50",
+    "line_color": "#4CAF50",
+    "icon_color": "#4CAF50",
+    "z_index": 10,
+    "blink": 0,
+    "is_active": 1
+  },
+  {
+    "doctype": "Drainage Condition Style",
+    "condition_level": "Needs Cleaning",
+    "display_name": "Cần nạo vét",
+    "color": "#FFC107",
+    "line_color": "#FFC107",
+    "icon_color": "#FFC107",
+    "badge_text": "!",
+    "badge_color": "#FFC107",
+    "z_index": 30,
+    "blink": 0,
+    "is_active": 1
+  },
+  {
+    "doctype": "Drainage Condition Style",
+    "condition_level": "Partially Blocked",
+    "display_name": "Tắc một phần",
+    "color": "#FF9800",
+    "line_color": "#FF9800",
+    "icon_color": "#FF9800",
+    "badge_text": "!",
+    "badge_color": "#FF9800",
+    "z_index": 50,
+    "blink": 0,
+    "is_active": 1
+  },
+  {
+    "doctype": "Drainage Condition Style",
+    "condition_level": "Fully Blocked",
+    "display_name": "Tắc hoàn toàn",
+    "color": "#F44336",
+    "line_color": "#F44336",
+    "icon_color": "#F44336",
+    "badge_text": "!!",
+    "badge_color": "#F44336",
+    "z_index": 70,
+    "blink": 0,
+    "is_active": 1
+  },
+  {
+    "doctype": "Drainage Condition Style",
+    "condition_level": "Emergency",
+    "display_name": "Khẩn cấp",
+    "color": "#B71C1C",
+    "line_color": "#B71C1C",
+    "icon_color": "#B71C1C",
+    "badge_text": "!!!",
+    "badge_color": "#B71C1C",
+    "z_index": 100,
+    "blink": 1,
+    "is_active": 1
+  }
+]

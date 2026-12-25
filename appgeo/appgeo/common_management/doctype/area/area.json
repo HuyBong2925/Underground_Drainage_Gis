@@ -1,0 +1,140 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-04-03 02:22:13.674101",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "area_code",
+    "area_name",
+    "area_type",
+    "ward_name",
+    "province_name",
+    "management_unit",
+    "section_geometry",
+    "geometry_type",
+    "geo_json",
+    "area_m2",
+    "section_info",
+    "description",
+    "is_active",
+    "app_name"
+  ],
+  "fields": [
+    {
+      "fieldname": "area_code",
+      "fieldtype": "Data",
+      "label": "Area Code",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "area_name",
+      "fieldtype": "Data",
+      "label": "Area Name",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "area_type",
+      "fieldtype": "Select",
+      "label": "Area Type",
+      "options": "Ward\nRoad Segment\nPark\nMedian Strip\nResidential Area\nOther Public Area",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "ward_name",
+      "fieldtype": "Data",
+      "label": "Ward Name"
+    },
+    {
+      "fieldname": "province_name",
+      "fieldtype": "Data",
+      "label": "Province Name"
+    },
+    {
+      "fieldname": "management_unit",
+      "fieldtype": "Link",
+      "label": "Management Unit",
+      "options": "Unit"
+    },
+    {
+      "fieldname": "section_geometry",
+      "fieldtype": "Section Break",
+      "label": "Geometry / Ranh giới khu vực"
+    },
+    {
+      "fieldname": "geometry_type",
+      "fieldtype": "Select",
+      "label": "Geometry Type",
+      "options": "\nPolygon\nMultiPolygon\nLineString\nPoint",
+      "default": "Polygon"
+    },
+    {
+      "fieldname": "geo_json",
+      "fieldtype": "Code",
+      "label": "GeoJSON",
+      "options": "JSON",
+      "description": "GeoJSON FeatureCollection dạng chuỗi JSON – được sinh tự động từ bản đồ"
+    },
+    {
+      "fieldname": "area_m2",
+      "fieldtype": "Float",
+      "label": "Area (m²)",
+      "read_only": 1,
+      "description": "Diện tích tính toán từ polygon (m²)"
+    },
+    {
+      "fieldname": "section_info",
+      "fieldtype": "Section Break",
+      "label": "Thông tin bổ sung"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": "1"
+    },
+    {
+      "fieldname": "app_name",
+      "fieldtype": "Data",
+      "label": "App Name",
+      "description": "Tên app sở hữu record này (vd: geo-tree, land-management)",
+      "in_list_view": 0
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2026-04-23 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Common Management",
+  "name": "Area",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "row_format": "Dynamic",
+  "rows_threshold_for_grid_search": 20,
+  "sort_field": "creation",
+  "sort_order": "DESC",
+  "states": [],
+  "autoname": "field:area_code",
+  "title_field": "area_name"
+}

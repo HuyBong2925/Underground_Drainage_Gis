@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8875309127316573,
+        0.2762791105125937,
+        1.8895436962382268,
+        0.27718465714169793,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20587",
+      "ten_xa": "Gò Nổi",
+      "sap_nhap": "Điện Phong, Điện Trung, Điện Quang",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 64,
+      "dtich_km2": 36.2,
+      "dan_so": 29968,
+      "matdo_km2": 827.85,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

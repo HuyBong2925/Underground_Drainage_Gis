@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8840522446396295,
+        0.27049437378649044,
+        1.8876577632616924,
+        0.2730255375341958,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20779",
+      "ten_xa": "Hiệp Đức",
+      "sap_nhap": "Tân Bình, Quế Tân, Quế Lưu",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 87,
+      "dtich_km2": 150.47,
+      "dan_so": 14931,
+      "matdo_km2": 99.23,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

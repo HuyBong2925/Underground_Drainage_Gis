@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8923164484609925,
+        0.26870062910104564,
+        1.8951296748691129,
+        0.27036364862551676,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20977",
+      "ten_xa": "Đức Phú",
+      "sap_nhap": "Tam Sơn, Tam Thạnh",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 20,
+      "dtich_km2": 108.97,
+      "dan_so": 9240,
+      "matdo_km2": 84.79,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}

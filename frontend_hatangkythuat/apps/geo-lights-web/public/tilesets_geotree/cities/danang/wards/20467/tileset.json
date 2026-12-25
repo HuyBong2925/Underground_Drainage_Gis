@@ -1,0 +1,35 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "geometricError": 100,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.8777562486157406,
+        0.27647528552051764,
+        1.880399532314594,
+        0.2795940841740765,
+        0,
+        300
+      ]
+    },
+    "geometricError": 100,
+    "refine": "ADD",
+    "extras": {
+      "ma_xa": "20467",
+      "ten_xa": "Đông Giang",
+      "sap_nhap": "Prao, Tà Lu, A Rooi, Zà Hung",
+      "tru_so": "đang cập nhật",
+      "loai": "Xã",
+      "cap": 2,
+      "stt": 82,
+      "dtich_km2": 169.43,
+      "dan_so": 8870,
+      "matdo_km2": 52.35,
+      "ma_tinh": "48",
+      "ten_tinh": "Đà Nẵng"
+    },
+    "children": []
+  }
+}
